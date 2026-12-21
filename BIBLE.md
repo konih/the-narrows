@@ -1,0 +1,258 @@
+# The Narrows: series bible
+
+This is the reference for later books. **It contains spoilers for every book so far.** It records the state at the end of Book One, *Running Dark*. If this file and a chapter disagree, the chapter wins: correct this file and note the clash in that book's `ERRATA.md`.
+
+---
+
+## 1. Rules of the setting (fixed)
+
+### The Narrows
+- A seam between the Culture's universe and this one. A Culture survey ship found it in deep infraspace by accident. Nobody knows who made it.
+- It "breathes": it opens on a cycle of about **31 days**, which by the end of Book One had slowed to **34**.
+- Each opening passes at most about **1.1 km of hull and about 2 Mt**. Big ships have to be cut up to pass: *Just Passing Through* came in fourteen pieces.
+- Home can send only a trickle. People and drones come through in small numbers. The **seam guard *Doorstop*** sits at the crossing and can sterilise and quarantine anyone going home.
+- At the end of Book One the seam is **under pressure from this side**, and has been since the night of the feast on Tavrine.
+
+### Hyperspace is silted
+- In this universe hyperspace lies against the warp. Culture ships run in the **shallows**, at a little over **3,000c**.
+- Deeper is faster and closer to the "warm place". Minds can feel its attention as a current.
+
+### The wick and the hood (the core Mind rule)
+- Minds think partly in hyperspace, so here they think next to the warp.
+- **Hooded:** folded into matter at about **1/10,000** of capacity. Nineteen hours of hooded thought equal about seven seconds at full wick.
+  - Hooded Minds are slow, and they can hold **only one coherent model of a deceptive contact at a time**.
+  - Aeldari holofields and Slaaneshi glamours that cross each other break that model.
+- **Lit:** at full capacity a Mind sees everything, and **is seen by the warp**. It can be infected.
+- Sub-sentient machines (knife missiles, runners, pinholes, creel) are quiet. Drones are faintly visible.
+- **Distributed thinking is a giveaway.** Networking many quiet machines into one picture is as loud as a Mind.
+- Lit, a Mind can still read only instruments, hands and sights. Reading human brains is forbidden, as it is in the Culture.
+
+### No Grid, no displacement
+- No gridfire and no free energy. Anything displaced comes back with passengers.
+- **All power** comes from deuterium skimmed from the brown dwarf (the straw), through fusion, into antimatter.
+- The **CAM** press makes about **3 warheads a month**.
+- Lit field-work burns antimatter fast: in Book One, 70% of *Penny*'s store went in nine seconds.
+
+### Void shields
+- Energy absorbed by a void shield **vents into the warp** at the struck shield. Firing lasers into one feeds the warm place.
+- Slow matter (shuttles, boarding torpedoes, spindles on their final coast) passes through void shields.
+
+### Effectors
+- An effector can kill machines, such as fire-control directors and cogitators.
+- It is useless against crews laying guns by **optical sight**, unless the Culture does to a human brain what it does not do.
+
+### Signals
+- **Tight-beam:** a thread of signal laid through the shallows. It is quiet if kept short, and frays in the silt beyond about two light-years.
+- **Runners:** sub-sentient couriers with "the mind of a wasp", at about **360c**. From Tavrine to the Cellar takes **11 days**.
+- **Flare:** a single loud hyperspace ping for emergencies. Astropaths hear it too.
+- **Relays and pinholes:** relays sit in system haloes. Pinholes are dumb listening drones on the ground that hold messages for the relay's runner.
+  - After Book One, Aumbry has cut the last relay to **one runner a fortnight**.
+
+### Backups and lace
+- Lace states go home **monthly**.
+- In Book One, Kessle's backup was two years old, and the GCU crew's were three weeks old.
+- Revival happens **at home only**.
+
+### Daemons and consent (Book One's local rule)
+- The Slaaneshi manifestation in Book One got in through the **Open Hand** rite: "We share only what's given. We never take."
+- What is given in that rite can be **asked back**: "I'll carry my own now". Oramé used this to pull every thread into herself, so Kroll's sword could end it.
+- Kroll believes this is a universal law of the god. **It is not established as one.** Slaanesh's claim on Aeldari souls contradicts it. Treat it as a property of this pact only.
+
+---
+
+## 2. People
+
+### The Culture expedition ("the Cellar")
+At the start there were **212 humans and about 640 drones**. After the vote, **168 humans** remain and **38** left through the *Doorstop*.
+
+- **Lio**: Special Circumstances agent on Tavrine, under cover as a hospice medicae at the Barrowfield Mercy.
+  - She wears a **gauze**: a second skin that is also a suit, a pharmacy and a small field. It can heal or feed her knives, but not both at once.
+  - She has two knife missiles, **Left and Right**, with about 90 seconds of full cutting per charge.
+  - She forged **31 death certificates** with Mags to hide people from the levy.
+  - **Status:** by choice, in Inquisitor Kroll's custody, as a witness who could recognise the lost fragment of *Penny*'s voice. The Ordo does not know about her.
+  - Her last report: "Don't come for me. Stay dark. Stay small. Stay."
+- **Kessle**: Lio's drone, which lived in the skull of Brother Amadeus Kell (d. 794.M41) on its bracket at the Mercy. It wiped itself on the stair rather than be taken. Its backup at home is two years old.
+- **Oramé**: a composer who heard the 19-day "interval" in the warp-noise. She switched off her own drug glands.
+  - Aumbry sponsored her trip, under cover as **Sister-Adept Orma Tass of the Lesser Horn-Works**.
+  - She retimed the shift-horns for the House, swapped in the true note, and gave herself to the thing.
+  - She then took back every thread and died on Kroll's sword. Her last words: "Glands are off… I wanted to feel it."
+- **Aumbry**: leads the expedition, and carries the guilt for sending Oramé. He does not order SC agents home. He abstained in the vote.
+- ***Passing***: the Mind of *Just Passing Through*, the Expeditionary Foundry (cut into fourteen pieces to cross the seam).
+- ***Bad Penny***, now ***Kept Anyway***: a Gauge-class Limited Offensive Unit (about 600 m), which narrates in the first person.
+  - It promised Lio: "if she flared, I'd come and get her out".
+  - When it went lit it was infected, and it amputated **4%** of itself. It kept the promise but lost the reason for it.
+  - The lost fragment fell into the warp, held by the Prince of Pleasure.
+  - It chose Lio's wish over its own promise and renamed itself. At the edge of itself it hears a phrase.
+- **Teshe**: present when Etcetera was infected and the MSV amputated itself (ch 1). She buried a slate under the pepper beds at **Hollisand**. Not yet paid off.
+- **The MSV *Sometimes You Just Know***, later the ***Then Again (Sometimes You Don't)***: the survey ship that found the seam. It lost 2% of itself to Etcetera and dropped the amputated part into **Kessuan Minor**. Its report is the doctrine every Mind here has read.
+- **Kamaru**: of **the Wrights**, a fabricator collective that built the sterile **pumps** (clean water on the Thirteenth Stair).
+- **Teo**: young straw engineer who argued for going home with a sterile exit. He went home through the *Doorstop*.
+- **Ruhe**: skiff pilot disguised as a Mechanicus salvage-lighter crew.
+  - She stayed down after the feast as a "salvage-adept" with a forged Ordo seal and built the **Kollum ledger** with the Shaft-head clerks.
+  - She is leaving on the levy-ship under a bonded name.
+- **The GCU *Ask Nicely***: killed in ch 6.
+  - Crew: **Sarai Velk**, **Pol Imbery**, **Wen Osterhout** and others. Four died and five survived.
+  - The drone **Fennel** was taken by the Aeldari, so they know where the Cellar is.
+- **The *Doorstop***: the seam-guard Mind.
+
+### Tavrine (Imperial)
+- **Mags (Margarethe) Debrett**: water-runner on the Thirteenth Stair and Lio's accomplice in the forgeries. She worked the lift at the junction.
+  - Her daughters are **Bett** and one other, aged 11 and 7.
+  - She is going to the **forge-world Kollum** as bonded labour with her family, on the ledger of **940 names**.
+- **Corporal Anko Ruel** of the 112th, Mags's cousin. He held the junction on conflicting orders, one of them forged. Made sergeant and gone with the **113th** to **Arrow's Fall**.
+- **Sister Hanne**: owner of the Mercy's charter, in treatment.
+- **Jory Halt**: burns patient in ch 2.
+- **Lady Celestine Abiel**: head of the **House of the Open Hand**, the pain-sharing cult. The governor's guard burned her and about **3,000** others with the House, to bury their extortion deal.
+- **Planetary Governor Aurelian Dask-Vane**: extorted Abiel for the tower warrants. He burned the House and the evidence. **He is still in power and is a loose thread.**
+- **Absalom Treve**: Master of Whispers. **Corvin Ashe**: his clerk, who carried the forged paper.
+- **Precinct-captain Hale**: Arbites, in the watch-room during the purge.
+- **Magos Vorlaine Ostrakh**: recovered Gothic words from the captured relay. He wanted the xenos vector, petitioned Darrow twice and was refused.
+
+### The Inquisition
+- **Inquisitor Aurea Kroll**, Ordo Malleus or Hereticus (not specified).
+  - As a child she was spared by a daemon at a hospice harvest festival on **Saint Venna's Rest**. Since then she has burned nine such hospices.
+  - She runs a **triangulation choir** of astropaths.
+  - She ordered the targeted purge of about **1.25 million** in Low Ninefold, using Oramé's slate, which mapped the "anchors".
+  - Her argument: "It does not need you to be wicked. It needs you to want." "His mercy is that He does not ask."
+  - She is fearful and fixed in her views, not converted. She holds Lio as a useful witness and bargained the ledger for Lio's custody.
+  - She wrote to Darrow: "You will do me the courtesy of the same."
+- **Old Ithe**: her blind senior astropath. He died on the stair after Oramé took the threads back.
+- **Interrogator Gethin Pruitt**: spotted the forgery, and traced the forged order to the House's vox-array.
+- **Seren Mau**: astropath on the *Tolland*, who died touching the runner's wake: "It's large and it's kind."
+- The choir's surviving member is aboard the *Vigil Unbroken*. **Its strength after Book One is unresolved.**
+
+### Battlefleet
+- **Lord-Captain Odile Darrow** of the ***Sanction of Vell***, a Lunar-class cruiser of about 5 km, 91,000 crew and 1,700 years' service.
+  - She is afraid of the Culture from ch 4.
+  - She cut the vox against the siren music and fired the ventral lance that cut the hive's power trunk, killing thousands.
+  - She signalled by shutter-lamp: "IF YOU ARE NOT OUR ENEMY, THEN WHICH OF US IS SHE?" then "WATCH US".
+  - She **scrammed her own reactor** so the lit Mind could tell her ship from the renegade.
+  - She lost about **18,400** of her crew.
+  - She wrote the xenos departure heading with **its fourth figure one higher**. Only her log goes to the Ordo; Merriot's augur-slate sits unread in the archive.
+- **Merriot**: auspex officer, who kept silent. **Pike**: master of ordnance.
+- **Commander Ilyas Frane** of the ***Mercy of Tolland***, a Sword-class frigate. It netted the relay. The renegades **towed its hulk into the rift with about 2,600 aboard**.
+- The ***Restraint***, a Sword: lost.
+
+### The Aeldari (Corsairs of the Gilt Thorn)
+- Allied to an unnamed craftworld whose **Farseer has not yet appeared on the page**.
+- **Prince Saedhir**: his sail was burned by CAM in ch 6. He carried a two-part, distorted ultimatum: "If you remain in this place after the turning of the season, he will come to where you are."
+- **That season has turned. The debt is open.**
+- They see the Culture as "you are us, before".
+
+### Chaos
+- ***Asterine's Patience***: a renegade Lunar-pattern cruiser, slaved to the Prince of Pleasure. Its burst to the House read: "TO THE OPEN HAND, FROM THE FEAST… WE COME AT THE FULL. KEEP THE DOOR WARM."
+  - It was broken in three by CAM. Its stern went back into the rift.
+- A **Slaughter-class** cruiser was crippled by a spindle.
+- **Two Idolators**: one was gutted by spindles and towed out; the other was killed by the *Sanction*'s lance.
+- **Daemonettes:** shell-pink, with crab claws, laughing, unhurried.
+
+---
+
+## 3. Places
+
+- **The Herrow Reach**: the Imperial sub-sector.
+- **Tavrine**: a hive world. **Hive Ossuan** holds 3.1 billion people on a plateau, with a 17 km spire.
+  - **Low Ninefold** (40 million) is the lower hive: stairs (terraced shafts), the **Ninth Shaft**, the **Thirteenth Stair** (the Mercy, 300 m above the Sump), the **Sump** (poisoned water, glowing green), and **firebreaks** with brass-lever controls.
+  - **Shift-horns** sound through the lower hive. The master horn sits at the top of the Ninth Shaft, with about 3,000 clockwork horn-clocks. The note is about 41 Hz with a pulse below hearing.
+  - **The Hedge** is the system's outer ring, where the relays sit.
+  - **The lay-by** is a parking point **1.4 ly** from Tavrine.
+- **The Cellar**: a rogue **brown dwarf** **11 ly** from Tavrine. The foundry orbits it at about 12,000 km with a 12,000 km field-held **straw** into the storm.
+- **Kollum**: a forge-world taking the labour tithe.
+- **Arrow's Fall**: where the 113th is going.
+- **Saint Venna's Rest**: Kroll's childhood world.
+- **Hollisand**: where Teshe buried the slate.
+- **Kessuan Minor**: the star into which the *Then Again*'s amputated part was dropped.
+
+---
+
+## 4. Hardware and inventions
+
+- **Spindle**: a 12 m dense dart thrown from a spine mass-driver.
+  - It crosses at a few hundred km/s, flips and brakes; the burn is the one visible moment.
+  - It coasts the last stretch at a few hundred m/s through the shield, then lights its motor inside.
+  - Against Aeldari, which have no void shields, spindles are thrown fast.
+- **Creel**: a sheet of about 9,000 thumbnail microdrones held to the ship's field. It catches incoming fire and boarders, and is quiet. Aeldari scatter-bursts can shred it.
+- **Field-hands**: manipulator fields. Lit, scaled to a kilometre across, at a range of about 40 km at most. They are very expensive.
+- **Knife missiles**: quiet. Guiding many of them at once is loud.
+- **Warbots**.
+- **Gauze**: see Lio.
+- **Pinholes**, **relays**, **runners**, **flare**: see section 1.
+- **Skiffs** disguised as Mechanicus salvage-lighters.
+- **The Wrights' sterile pumps.**
+- **On the Imperial side:**
+  - Kroll's **triangulation choir**.
+  - **Boarding nets** of adamantine monofilament for catching a drone.
+  - Shutter-code signal lamps.
+  - Speaking-tubes when the vox is down.
+
+---
+
+## 5. Inventory and state at the end of Book One
+
+- ***Kept Anyway*** (ex-*Bad Penny*):
+  - 18 CAM, 2 spindles, nearly 800 knife missiles, 8 warbots.
+  - About a quarter of its antimatter.
+  - 4% smaller; slower even when hooded.
+  - About 1,500 knife missiles and 4 warbots were sent to Ossuan; some were switched off by the host. **What happened to the rest is undefined.**
+- **The CAM press**: about 3 warheads a month.
+- **Relays**: all closed except one, which sends one runner a fortnight.
+- **The vote**: 131 stay, 72 go, 3 abstain. Drones and Minds took part: drones split like the humans, and the Minds deferred.
+  - The stay is open-ended; the plan suggested a review after some clean seam cycles.
+- **Tavrine**: the rift closed after the purge. The lower hive is burnt in places. The Thirteenth Stair was spared.
+
+---
+
+## 6. Timeline of Book One (relative)
+
+1. **Years before:** the MSV finds the seam, and Etcetera is infected. Nine years before the book's present, the expedition comes through.
+2. **Months before:** Lio is in place at the Mercy; the relay and pinholes are set.
+3. **Ch 4:** the *Tolland* nets the relay. A runner escapes and Seren Mau dies.
+4. **Ch 6:** the *Ask Nicely* places a new relay, is hunted by the Gilt Thorn and dies. *Penny* fights; Fennel is taken; the ultimatum follows; the relays close.
+5. **Ch 7–9:** Oramé comes down. The pumps are installed. The House asks her to retime the horns. The Arbites raid (29 dead).
+6. **Ch 10–11:** the forgery backfires. The feast is moved forward to "the next turning" (six days). Oramé is possessed. The sky tears.
+7. **Feast night** (one clock, measured from the master horn):
+   - The flare goes out.
+   - The junction is held for about two hours.
+   - Darrow's lance blacks out the hive at about T+2h.
+   - The *Patience* comes alongside at about T+3h.
+   - *Penny* arrives at about T+4h. The lift reaches the platform late in the fourth hour.
+   - The greeting on the stair; Kroll; Ithe; Oramé.
+8. **Day 1–2:** the watch-room, the purge, the House burned, the ledger, the custody bargain. Lio's report goes to the pinhole.
+9. **Day 11:** the runner collects the report. *Penny* copies it and leaves. The levy-ship leaves.
+10. **About day 22:** the runner reaches the Cellar. Then the vote, the *Doorstop*'s report, and 38 go home.
+
+---
+
+## 7. Open threads for Book Two
+
+- What presses on the seam from this side, and what it learned from *Penny*'s lost 4%.
+- The phrase *Kept Anyway* hears at the edge of itself.
+- Lio in Kroll's keeping. The fortnightly runner is her only line home.
+- Prince Saedhir's debt, now due. The Farseer, unseen. The Aeldari know where the Cellar is.
+- Governor Dask-Vane, who burned the House, and whatever Hale and Pruitt kept on paper.
+- Mags, the girls, Ruhe and 940 names going to Kollum.
+- Ruel and the 113th at Arrow's Fall.
+- The *Tolland*'s hulk and its 2,600 crew, taken into the warp.
+- Darrow's false fourth figure. Ostrakh and Mars want the vector.
+- Teshe's slate under the pepper beds at Hollisand.
+- The choir's reduced strength.
+
+---
+
+## 8. Style decisions for the series
+
+- **Narrators:**
+  - *Penny* speaks in the first person, confiding but not narrating its refusals. It says "on the record" at most once a book.
+  - Oramé's sections are in the second person, addressed by the listener.
+  - Every other viewpoint is close third person.
+- **Imagery:** no lamp, moth or candle metaphors (literal signal lamps are fine). Keep "wick" and "hood" as the Mind terms.
+- **Tics to avoid:**
+  - "very";
+  - "was silent" and "for a long time" pauses;
+  - bare "I know." replies;
+  - "the way you'd…" similes;
+  - lists of names;
+  - glosses at the end of chapters that explain the image.
+- **Battles:** on the page, with the outcome in doubt and a stated cost.
+- **Imperial scale:** millions and billions. Regiments and levies run to tens of thousands.
+- **Names:** no reuse of *A Galaxy of Grief* cast names, and none of the devices of AO3 649448.

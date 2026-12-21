@@ -4,6 +4,8 @@ An unofficial fan series crossing Iain M. Banks's Culture with Warhammer 40,000,
 
 The Culture belongs to the estate of Iain M. Banks, and Warhammer 40,000 to Games Workshop. This is non-commercial fan work. No text from either is reproduced.
 
+See `BIBLE.md` for the cast, rules, hardware, inventory and open threads. It contains spoilers.
+
 ## Books
 
 - **Book One: Running Dark.** See `books/01-running-dark/`: twenty chapters in four parts, about 77,000 words.
