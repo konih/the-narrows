@@ -12,3 +12,7 @@ See `BIBLE.md` for the cast, rules, hardware, inventory and open threads. It con
   - `notes.md`: setting rules, inventions and open threads.
   - `ERRATA.md`: known inconsistencies and what a revision should fix.
   - `PLAN.md`: the plan and its revision after critique. It contains spoilers.
+- **Book Two: Second Nature.** See `books/02-second-nature/`: twenty chapters in four parts, about 84,000 words.
+  - `notes.md`: new rules (the caul), the straw-day ledger, inventions and open threads.
+  - `ERRATA.md`: what the critiques found, what was fixed, and what was left.
+  - `PLAN.md`: the plan and its revision after critique. It contains spoilers.

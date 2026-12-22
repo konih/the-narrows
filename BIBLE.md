@@ -1,6 +1,6 @@
 # The Narrows: series bible
 
-This is the reference for later books. **It contains spoilers for every book so far.** It records the state at the end of Book One, *Running Dark*. If this file and a chapter disagree, the chapter wins: correct this file and note the clash in that book's `ERRATA.md`.
+This is the reference for later books. **It contains spoilers for every book so far.** Sections 1–8 record the state at the end of Book One, *Running Dark*. Section 9 adds Book Two, *Second Nature*, and overrides sections 1–8 where they differ. If this file and a chapter disagree, the chapter wins: correct this file and note the clash in that book's `ERRATA.md`.
 
 ---
 
@@ -223,7 +223,7 @@ At the start there were **212 humans and about 640 drones**. After the vote, **1
 
 ---
 
-## 7. Open threads for Book Two
+## 7. Open threads for Book Two (most picked up; see section 9)
 
 - What presses on the seam from this side, and what it learned from *Penny*'s lost 4%.
 - The phrase *Kept Anyway* hears at the edge of itself.
@@ -256,3 +256,118 @@ At the start there were **212 humans and about 640 drones**. After the vote, **1
 - **Battles:** on the page, with the outcome in doubt and a stated cost.
 - **Imperial scale:** millions and billions. Regiments and levies run to tens of thousands.
 - **Names:** no reuse of *A Galaxy of Grief* cast names, and none of the devices of AO3 649448.
+
+---
+
+## 9. Book Two: *Second Nature*
+
+About ten years after the expedition came through, and the year after the feast. Four parts: Spending, The Core, The Caul, The Weir.
+
+### New rules (fixed for the series)
+
+- **The caul.** A skin grown round a Mind's hyperspatial lobes, derived from a stolen Imperial Gellar core.
+  - A cauled Mind runs at about **1/100** (hooded is 1/10,000). Seven seconds of full thought takes a little under 12 minutes cauled.
+  - It needs a living **face**, linked live through lace. A recording or backup fails: the warp asks *who's there?* and a recording cannot answer.
+  - The face holds a **cut-switch** in their own lace that only they can trip (Pell's rule, won by vote).
+  - **The warp slides off attention aimed elsewhere.** A face absorbed in work holds the caul like stone. A face that looks at the Mind, or at the warp, is "a face at a window" and thins it.
+  - A face looking away **cannot hear the Mind**. The link carries the face's state, not words. A face that dies inside the caul **drags** the Mind down with it, so the rule is *if you're going, cut first*.
+  - It tears from outside when a **void shield vents** nearby; at 80,000 km that was still enough. It also tears through the face's fear, withdrawal or death.
+  - *Kept Anyway* has a hard governor at 1/100.
+  - **Cost:** a rota of four faces on four-hour watches, for ever, each at a craft. Watches double to eight hours in danger, because a handover is the thinnest moment. At the end of the book: 8 of 199 people for two Minds.
+  - At handover the faces say *"Steady. Steady. There."* (the child's first words, which were Ysolt's).
+  - Imperial choirs hear cauled Minds faintly as **"a ship at prayer where no ship is"**.
+- **Kollum plates.** The heart of a Gellar field: plates pressed over 30 days by choristers' prayer, still linked live to each chorister. They go **thin** when the chorister dies and drag at the field. Breaking one **wakes** its chorister.
+- **The lead.** A cauled thousandth of a Mind on a field anchor, lowered into the warp down a tight-beam line, with a hooded hull hauling on a second line. *Penny* lost one thousandth of itself cutting it.
+- **Folding another.** A hooded Mind can put its hood over a lit newborn and hold it until the newborn folds itself. *Passing* did it once, for 4 seconds of lit time.
+- **Grown Minds** wake on their own clock. A lattice can be held back days, not seasons.
+- **The *Doorstop*'s plug.** The guard can put its hull and field into the mouth of the seam. It then has nothing left to throw, so a second ship must fire.
+- **CAM in the seam.** Two CAM thrown into the open mouth halved the thing leaning on it and "bruised" the door. The breath is now **about 41 days**.
+- **The Farseer's terms (in force):**
+  - Hidden Aeldari watchers will kill, without warning, any Culture Mind that lights within **50 ly of the seam**.
+  - No Mind may be born within 50 ly. The Cellar is 35 ly from the seam; the Attic is 54. Ithrenne: "I know where your Attic is."
+- **Weir doctrine.** Unnetworked gun-rings with two crew who decide for themselves. Bearings may be called aloud on the voice channel; a fire-control model is never shared.
+  - **Crossed holofields add their brightness.** The bright place is always a phantom. Lisle's rule is to lay on the dim side.
+- **Running out.** A hooded hull needs about a light-hour (just over 7 AU) of clear space to drop into the shallows. Near a busy world there may be one clear direction, which gives away a bearing.
+
+### The ledger (straw-days)
+- One CAM: 10. One weir: 4. One Wherry: 25.
+- The Attic's seed and straw: 120. The Lock-class hull: 200 (**a third built** at the end). Its Mind: 40.
+- *Penny* refilled: 60.
+- The press ran at about 1 CAM a month during the build-out. It is **down for two months** after the battle.
+- Not fully reconciled; see `books/02-second-nature/ERRATA.md`.
+
+### People: new and changed
+**The Cellar** (population 199 after 31 volunteers came through):
+- **Kamaru**: Wright, the builder; he argued for the build-out ("Start it"). He is *Penny*'s face; Sefa Moll saved his watch at the breath. He said yes to the Farseer's terms after Aumbry did.
+- **Ysolt Marrane**: glassmaker and weir gunner (*The Gather*). She was the child's face. **Dead**: she cut her switch four seconds before her window failed, so the child was lit rather than dragged. Her lace state, 44 days old, has gone home.
+- **Tam Ores**: about 80, her number two, a former gardener. He survived and kept her bowl.
+- **Dov Quell**: reluctant captain of the Wherry *Hands Where I Can See Them*. **Dead**, by a Hemlock's last pulsar after his drones took the prince.
+- **Hessa Lund**: captain of *Steady On*. **Dead**, lost with all 9 humans and 20 drones.
+- **Ossery**: Attic engineer and one of the child's faces.
+- **Pell**: Wright drone. It built the switch.
+- **Lisle**: old drone gunner in Nought. It is the child's face and winds clocks. Its dim-side shot took the *Galshaer*'s sail.
+- **Corra Fenn** (cook): one of the child's faces. ***Penny*'s faces** are Kamaru, Ruhe, **Sefa Moll** (straw engineer) and **Danno Pike** (carver).
+- **Aumbry**: ten years leading. He was *Penny*'s first face, at the sounding, and the warp reached him. He was damaged and is recovering in the stern garden. He has resumed sitting under the beech.
+- **Ruhe**: led the Kollum reliquary theft by forging cards. Now *Penny*'s face; she sits with Anwe.
+- **Anwe**: an ex-Mercy orderly and Kollum chorister who came out with Ruhe and sits with the plates. At the end, ten plates are warm. Osric Hale's is thin, and Hastra Vine's went cold.
+- **Fennel**: carried the Cellar's answer ("we'll hood our own first") to the Aeldari and stayed a year as a self-appointed hostage. It was returned, examined by the *Doorstop*, found clean (unprovable), and sent home.
+- **Bracket**, a drone, and **Arne Halloway**: died at the Attic during the build.
+- **Wick**: shop-drone killed at Kollum. Its backup was nine months old.
+- ***Second Nature***: the newborn Mind, born cauled and never lit except for 4 seconds. It named itself for the hooding reflex. It has not yet agreed to enter the Lock-class warship hull.
+- ***Kept Anyway***: now 614 m (was 640). About nine years old. Fitted with the caul and a governor. Has **9 CAM**. It refused the fragment's fake flare.
+- **The *Doorstop***: seven years at the seam. Gutted: half its armour gone, 171 of 180 drones lost, field-generators dark. Its Mind survives hooded. It **cannot say whether half the room went through**.
+
+**Kollum** (a forge world, 14 ly from Tavrine, about 20 ly from the Cellar, 9 billion people):
+- **Fabricator-Locum Hesk**: small and mild. He accepted Kroll's seal in exchange for a warrant and ship for Ostrakh's survey, and keeps Lio's blood.
+- **Magos Ostrakh**: has a chart with **two crossing lines**, Tavrine day 11 and Kollum, meeting about 11 ly from Tavrine, roughly on the Cellar. He will go there quietly.
+- **Gang Nine** (118, Tavrine levy) in Coolant Hall Nineteen. **Mags** survived the decimation (12 hanged; Tull counted past her to **Oster**). The forged cards hold; Grete (12) is exempt. **Enginseer Tull** turned his grille away.
+- **Fennick**: archive clerk.
+- **The pinhole** sits behind the brass at station 16, under a chalked aquila. Lio used it once, with Kroll listening.
+
+**Imperium:**
+- **Kroll** now has the Dauntless ***Cadrel's Vigil*** (renamed for the saint and the lost *Vigil Unbroken*), and the choir is rebuilt to five: **Tobiah** (a boy), **Mistress Orsolin** and others.
+  - She commits two crimes for the Throne. She let Lio warn the Cellar, and she certified Darrow's false log under her own seal, threatening to burn herself and Hesk.
+  - Her motive is that the door works both ways: if the thing goes through, it comes back bigger.
+  - She wants Darrow as an instrument she can hang, not as a convert.
+  - She pins the empty quarter where the lines cross.
+- **Lio**: in chains on deck nine of the *Vigil*. Her gauze is worn thin, and a **second flare-seed** has grown at her throat. She refused to flare on the *Tolland*. Daske is a kind guard; Hasse holds the meltagun at her back.
+- **Senna Hode**: the *Tolland*'s survivor. She lived a year beside the room by reading lamp-codes and never looking. She found the "look away" rule independently.
+- **Darrow**: in refit, then fired port lances on *Penny* at Kollum and hit it (a 60 m cut). Her false log now stands under Kroll's seal. **Merriot** (young, five years aboard) kept her secret.
+- **The *Tolland***: the Book One hulk, back out of the warp at Gauntry. It was lanced dead; 29 of the 240 who boarded died.
+
+**The Aeldari:**
+- **Farseer Ithrenne** of an unnamed craftworld, in the **Dome of Crystal Seers**: old, with her ankles turning to crystal. She paid Saedhir's Commorragh ransom with her brother's soul-stone. She misread "he" as Saedhir; it was the fragment.
+- **Prince Saedhir**: attacked the Cellar with the *Galshaer* (a Shadow cruiser), Hemlocks, Nightshades, a Hellebore and the captured Navy transport ***Dutiful Measure*** as a caul-breaker. He broke his promise to be done in an hour. He was taken, then exchanged for Fennel.
+  - Losses: the transport, a Nightshade and a Hemlock; the *Galshaer* was crippled and left. "Then she was wrong three times."
+
+### Places
+- **The Attic**: Old Coat, a gas giant of 2 Jupiter masses with 14 moons, around a dead white dwarf. It is 19 ly beyond the Cellar, away from the Reach and the seam, and **54 ly from the seam**. The seed plant is on moon 4; the straw is 22,000 km. A courier skiff runs every three weeks.
+- **Kollum**: the Ninth Reliquary, the Hall of Firing, the coolant halls and the card archive of 12 million cards.
+- **Gauntry**: a mining world of the Deep, with 4 million miners and an ore-station.
+
+### Hardware
+- **Weirs**: rings of 180–300 m with a hand-ground window, a telescope and two crew. **Nought** was the prototype. 16 were built and 6 lost.
+- **Wherry class**: 420 m and unminded, with 9 humans and 20 drones, a spine driver and 2,000 fire-and-forget knives launched in tens. *Hands Where I Can See Them* is damaged; *Steady On* was lost.
+- **Lock class**: a 1.6 km Offensive Unit hull at the Attic.
+- **Spindles**: 12 m dense darts, thrown at about 300 km/s and braked to a few hundred m/s to pass a void shield. A bad brake vents the shield (tens of TJ).
+
+### State at the end of Book Two
+- *Penny*: 9 CAM. Cellar magazine: 7 CAM. The press is down for 2 months. Weirs: 10 left.
+- The seam breathes on about 41 days; nothing leaned on the first new breath.
+- 37 Cellar dead (17 people, 20 drones) and the *Doorstop*'s 171 drones went home as lace states.
+- A vote under the beech on the Farseer's terms (move to the Attic?) is called for the next month.
+
+### Open threads for Book Three
+- Did half the room go through? The *Doorstop* cannot see.
+- A ship at prayer where no ship is, and Kroll's pin.
+- Ostrakh's survey ship heading for the crossing.
+- Hesk with Lio's blood.
+- Lio in chains, with a second flare-seed.
+- Kroll's two crimes and the courtesy she will ask of Darrow.
+- *Second Nature*'s choice about the warship hull.
+- The vote, and the Attic, which Ithrenne knows of.
+- Aeldari watchers inside the 50 ly circle.
+- The press down and a thin magazine.
+- Gang Nine, Tull, and Grete's exemption under scrutiny.
+- Parked: Teshe's slate, Ruel, Dask-Vane, Pruitt, Ostrakh's warbot.
+
