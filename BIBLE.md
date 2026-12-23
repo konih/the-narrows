@@ -1,6 +1,6 @@
 # The Narrows: series bible
 
-This is the reference for later books. **It contains spoilers for every book so far.** Sections 1–8 record the state at the end of Book One, *Running Dark*. Section 9 adds Book Two, *Second Nature*, and overrides sections 1–8 where they differ. If this file and a chapter disagree, the chapter wins: correct this file and note the clash in that book's `ERRATA.md`.
+This is the reference for later books. **It contains spoilers for every book so far.** Sections 1–8 record the state at the end of Book One, *Running Dark*. Section 9 adds Book Two, *Second Nature*, and overrides sections 1–8 where they differ. Section 10 adds Book Three, *In for a Pound*, and overrides sections 1–9 where they differ. If this file and a chapter disagree, the chapter wins: correct this file and note the clash in that book's `ERRATA.md`.
 
 ---
 
@@ -371,3 +371,71 @@ About ten years after the expedition came through, and the year after the feast.
 - Gang Nine, Tull, and Grete's exemption under scrutiny.
 - Parked: Teshe's slate, Ruel, Dask-Vane, Pruitt, Ostrakh's warbot.
 
+
+---
+
+## 10. Book Three: *In for a Pound*
+
+Twenty-two chapters in four parts: In for a Penny, Spread Thin, Under the Dust, In for a Pound. It runs about twenty months. D counts days from the wide breath that ended Book Two: first ferry D123, the horn at Tavrine D596, the last breath D615. Section 10 overrides 1–9 where they differ. Full rules are in `books/03-in-for-a-pound/notes.md`; the bends and the fixes are in `ERRATA.md`.
+
+### New rules (fixed for the series)
+- **Crowds are heard**; concentration rises above the galaxy's murmur, scattering does not; absorbed people are quiet. Measured in *mutters* on the guard's "ear" (background 12, ferry asleep 31, singing 58, at work 9).
+- **Spread thin**: crofts under about 2,000 people, a light-year or more apart, unnetworked, at work.
+- **Croft seeds** are sub-sentient and self-copying, and cannot tell a dead world from a sleeping tomb.
+- **Minds from home** cross hooded in crates and are cauled here. They are not born here.
+- **The watch**: faces at scale, a calling. The scarce thing is people who stay absorbed under fire.
+- **Kin tide tables**: a cauled Mind without a governor can run at up to 1/40 for minutes in a charted lee. *Penny* stays at 1/100.
+- **The fold**: one stolen Necron tesseract cell at the Attic, two metres closed. A Mind inside thinks at about 1/10, unseen, through a text-only keyhole. No fields cross it. Opening it requires playing back "the time it was locked at".
+- **Necrons** hear hyperspace use. They stride a few light-years without the warp, then recharge for days. Hapetheq law lets the tomb take anything awake within one stride; war beyond that needs the full court.
+- **The usual latitude**: SC acts without a public vote and answers afterwards, at home, to a reviewer, with a sealed record of what it tried first. The public rules do not change.
+- **Book One's pledge** (no Mind lit while the seam is under pressure) was broken once, at Tavrine, by *Prior Engagement*, which went home to answer.
+
+### People: new and changed
+**Culture:**
+- **Hennike Solberg-Ama**: SC, about 280. She keeps a grey book of the names of people who died because she chose (Ansel Varrow, the *Patient Inquiry*'s crew, and others), and under *Aurea Kroll* wrote "Examined at her own request. Career, est." She ordered the act at Tavrine and went home through the D615 breath to answer.
+- ***Prior Engagement***: Idiran-war Offensive Unit Mind, 48 years of war and seven centuries in store, given the 1,600 m Lock-class hull. Its faces were Oda Ferrant, Edmer Tay and Hob Asker, then Kamaru. It lit for under two seconds in Tavrine's Rind. An Aeldari picket held fire for 2.01 seconds, then shot it. It cut away its lit forward two-thirds. A skiff-sized core and 37 drones survive and went home with Hennike.
+- **Kamaru**: overrode the Cinder survey flag (Tolly's, with *Second Nature*'s caution beside it). Became *Prior Engagement*'s face and cut his switch at the horn without knowing what for.
+- ***Kept Anyway***: 9 CAM after Hollow Reed. Damaged at Tavrine drawing off a Cobra: a 12 m strip of dorsal skin, 1,400 creel microdrones and a warbot. Took Imperial augur pictures. New face: Orla Tenn, a potter.
+- ***Second Nature***: declined the warship hull, runs the croft seeds, and was first into the fold.
+- **Tobel Arrin** runs the Paper Office (eleven people and two drones, on the Attic's second moon); **Ottilie Brand** is his deputy at the lay-by.
+- **Corin Vayle** (wants a city and the second Lock first), **Sefa Moll** (the demonstration), **Tam Ores** (in Ysolt's place on the watch), **Ossery** (opened the fold).
+- **The *Draught Excluder*** guards the seam; the *Doorstop* went home on D164.
+
+**Kin (the Brônnhalt Compact):** Thrudda Yrsdottyr (factor), Kâhl Brannoc, Grimnyr Olvang, the Ironkin Ninety-Four, the Votann **Haldrûn** (failing, and declined to be sped up) in the fortress-ship *Settled Account*. Picket at Skarrow's Halt.
+- Deal (D339): metals to the Kin, gas to the Culture; tide tables; the Kin trade under Kin marks; a grudge clause on Mechanicus exposure; Hennike's indemnity.
+- They knew the Cinder looked "swept" and said nothing. Thrudda's clause, which Haldrûn accepted: whatever either side knows that could kill the other, the other hears.
+- The Kollum loss (a cargo and a licence) was paid from the bond. A T'au Water-caste offer is held open through them.
+
+**Necrons (Hapetheq Dynasty, tomb of Nekhtareth under the Cinder):** Overlord Djethek the Unhurried; **Ankhaset, Keeper of the Shut Doors**, who holds Ostrakh's chart, took a stellar fix with it, and wants to see the door. A lord was woken out of turn and the twelfth throne has filled.
+
+**Aeldari:** Saedhir took his waystone from the tomb and lost his lieutenant Iraethe. His price was the locations of eleven crofts inside the circle (7,940 people). Ithrenne's picket held for 2.01 seconds.
+
+**Imperium:**
+- **Kroll**, at Tavrine, built a case from the new water and a woken knife. Her warrant was to burn Low Ninefold (36 million), with the Thirteenth Stair exempt. She stayed it for nine days in her own voice, withdrew it when Lio's test passed, referred herself to her Ordo, and released Lio from the Stair bargain.
+- **Lio** stayed by choice, as the witness to what was done to Kroll. Her knife Left was the instrument.
+- **Darrow** had written her refusal before anyone asked. Her lamp to the dark read: SEEN / I HAD REFUSED BEFORE YOU ASKED / IT WOULD NOT HAVE BEEN ENOUGH.
+- **Ostrakh** reached the empty Cellar (D349) and followed SC's trail to the Cinder (D526). He was collected with 273 crew and skitarii. They are stranded out of true since the cell was taken, and his message brought the Imperium the Necrons.
+- **Mags**: Fennick was shot for a forged card. Three Ondrys live in dead men's names.
+- **Tull** kept the twelve death returns unfiled. **Hesk** has Kin marks in an audit and Orlo's coordinates.
+
+### Places
+- **Crofts**: Gimlet, Wether (the yard that chose to reproduce), Brask (shared with the Kin), Hollow Reed (abandoned), Larkrise (lost: 133 people, 40 drones), the Cinder (lost: 74 people, 17 drones), and about 38 working at D570.
+- **The Cellar** is stripped. The 800 m straw-collar still floats 200 km down in the dwarf's cloud.
+- **Tavrine**: five stairs drank the Sump again during the recall. The Second keeps the Guild's own tracer-less plant.
+
+### State at the end of Book Three
+- About 61,000 people from home, 9,000 drones and 171 of the Cellar's 182.
+- Five presses, about 12 CAM a month, 151 weirs, six Wherry IIs, one Lock hull lost and a second a fifth built. The fourth ferry came through on D615.
+- Dead in the book include: the Cinder 74 + 17; Hollow Reed 58 + 80; the raid 19 + 2 (and six Aeldari); Larkrise 133 + 40.
+
+### Open threads for Book Four
+- Ankhaset, the chart and the court. Can it hear the guard?
+- Home's review.
+- Kroll before her Ordo, with Lio.
+- Darrow's lamp.
+- The T'au contact.
+- The Kin clause.
+- The scorch on home's side and whether half the room went through.
+- The Aeldari knowing eleven crofts.
+- Ostrakh's stranded crew.
+- Parked: Teshe's slate, Ruel, Pruitt, Fennel.
