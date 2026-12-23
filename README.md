@@ -6,6 +6,8 @@ The Culture belongs to the estate of Iain M. Banks, and Warhammer 40,000 to Game
 
 See `BIBLE.md` for the cast, rules, hardware, inventory and open threads. It contains spoilers.
 
+Books One to Three are a working draft. `RETCONS.md` lists the story changes agreed for their revision; later books assume those changes.
+
 ## Books
 
 - **Book One: Running Dark.** See `books/01-running-dark/`: twenty chapters in four parts, about 77,000 words.

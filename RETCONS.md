@@ -1,0 +1,31 @@
+# Retcons: agreed changes to Books One to Three
+
+Books One to Three are a working draft. Before publication they get a revision pass, and this list says what that pass changes. Each book's `ERRATA.md` covers small continuity slips; this file covers story-level decisions made after the fact. Later books are written as if these changes have already been made.
+
+It contains spoilers.
+
+## Agreed
+
+**1. No tracers in disguised goods** (Book Three; first noticed while reading Book Three).
+The Culture disguises its pumps and cartridges as Imperial salvage and then puts the Wrights' batch tracers in them. A Culture that takes the Mechanicus seriously would never put a foreign signal into goods meant to pass as Imperial. Tradecraft rule from now on: goods carry no tags, and their isotopes match local ore.
+- Affects: `03-in-for-a-pound` ch04, ch06, ch10, ch19 (the pinhole polling batches, the knife that answers, the lure).
+- Needs a replacement for the lure and the tracking that does not live in the goods. Open.
+
+**2. Editing the tithe saves no one in sum** (Books One to Three).
+Changing Administratum rolls only moves the burden. The quota is filled from another world, or a front goes short and a world is lost somewhere. The Imperial Guard is cruel, but it is fighting real existential threats, and many of its soldiers volunteer because the alternative is the hive. People left off the roll stay in the hive with no work, fed at the minimum.
+- Book Three's help programme ("19 tithe rolls edited, 1.5 million not taken") stays as an event, but the text stops treating it as a clear good. A Mind does the honest accounting, either in Book Three's revision or early in Book Four.
+- Book Two ch08 and Book Three ch08: Mags changes the Kollum levy cards to spare people she knows, and Fennick is shot for it. Keep the event. In revision, make clear that it was human, that nobody was saved in sum, and that Fennick's death is an extra cost on top.
+- Check the tithe mentions in Book One (ch05, ch10, ch11, ch17) against this.
+
+**3. Culture citizens are not one temperament** (Books One to Three).
+So far the volunteers act mostly from duty, with some boredom. In revision, mix their motives: duty, boredom, wanting to be needed for once, prestige, altruism. Show the first signs of factions that compete for influence in a positive way.
+
+## Rules these changes set for later books
+
+- Disguised goods carry no Culture signature of any kind. Battlefield debris, such as a lost warbot whose isotopes are too pure (Book Three ch09), is fair evidence for the Imperium to find. That is the Culture losing something, not the Culture being careless.
+- Help that lowers deaths without raising the food supply creates a population surge, then hunger a generation later. The Imperium's answer to the hunger is a bigger tithe. Health aid comes paired with productivity or work, or the story shows what that costs.
+- The Culture's technology is a limited currency. It is shared on purpose and traded, never dumped.
+
+## Proposed, not yet agreed
+
+(None at present.)
