@@ -20,6 +20,7 @@ Books One to Three are a working draft. `RETCONS.md` lists the story changes agr
   - `PLAN.md`: the plan and its revision after critique. It contains spoilers.
   - `img/`: one illustration per chapter, AI-generated (via Codex image generation) from scene descriptions in the text.
 - **Book Three: In for a Pound.** See `books/03-in-for-a-pound/`: twenty-two chapters in four parts, about 94,000 words.
+- **Book Four: Hard Currency.** See `books/04-hard-currency/`: twenty-two chapters in four parts, about 92,600 words.
   - `notes.md`: new rules (crowds are heard, spread thin, the fold, Kin tide tables, Necron law), the new arithmetic, inventions and open threads.
   - `ERRATA.md`: the deliberate lore bends, what the critiques found, what was fixed, and what was left.
   - `PLAN.md`: the plan, revised after critique. It contains spoilers.

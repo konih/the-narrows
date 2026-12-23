@@ -439,3 +439,54 @@ Twenty-two chapters in four parts: In for a Penny, Spread Thin, Under the Dust, 
 - The Aeldari knowing eleven crofts.
 - Ostrakh's stranded crew.
 - Parked: Teshe's slate, Ruel, Pruitt, Fennel.
+
+## 11. Book Four: *Hard Currency*
+
+Twenty-two chapters in four parts: Answerable, Own Goal, Cheap at the Price, Hard Currency. The book runs from D640 to the door on D1312, with a coda at D1361. `books/04-hard-currency/DECISIONS.md` holds the calendar, the counts and the ship names; its chapters outrank this summary.
+
+### New rules (fixed for the series)
+- **Minds write ahead.** A slow Mind writes programs in the fold or at a hundredth: fire tables, engagement logic, whole lineages, launch cards, threat boards. These are loaded into unnetworked dumb machines that run at full speed. It is a habit learned here; at home Minds thought everything live. Programs cannot improvise, and an enemy who reads one beats it. People are the improvising layer.
+- **Edge command.** Crews decide in the fight; Minds set doctrine beforehand and read the record afterwards.
+- **Fear carries.** A frightened crowd is about three times as loud in the warp, and the noise feeds itself.
+- **Scrapcode** turns machines only through a trusted input: a light pattern, a sensor, a service call. Designs with no code cannot be turned. The Model 3 weir lineage was turned at Tallow and again at the door.
+- **The fauna.** Home breeds many design lineages, some with no code (*COBBLE*/"kettles", the hammer). Lineage names are painted on the outside of hulls until Ketterick (ch13); after that the outer hulls carry false bands and the true names are on the rack doors only.
+- **Wherry III.** A crewed hull of about 300 m with a mechanical mass-driver, "the hammer". Its round has no brain: a brass ring set by hand that flips it, burns it and coasts it through a void shield.
+- **The consent rule** (Selloway's finding): a face consents to a Mind lighting only in advance, in writing, with the purpose stated, and may refuse. "Twenty minutes is not consent."
+- **The Stopper.** A device on home's side, triggered by a dumb pressure vessel, with a circle of 5,000 km radius at the gauge. It closes the door for good if anything goes outbound. Kept by the *Rest Assured*.
+- **Lifeboats.** Home is sending people and Minds to other galaxies. Messages home no longer joke.
+- **No Mind lit at the door.** Home's Minds still run lit at home; that is what a breach would reach.
+
+### Home
+- Selloway (a weaver, chosen by lot) reviewed Tavrine. Three factions: Hold, Close, Hands Off. Hold won by a little over half after nine days; Close built the Stopper anyway. After D1312, home answered *Received*: the council votes again in a year, and every breath is full until then.
+
+### People: new and changed
+**Culture:**
+- **Teodor Quillon**: champion of a fleet game who once kept a school for a hundred years. Commands the *Patience of Saints*, carrying the squadron plot. His number two is Ilse Danner; the drone Abseil runs the plot. Lost *Clean Slate* at Ketterick (D1120). At the door he ordered *Plain Speaking* into the boat on the open record.
+- **Dasse**: a rival game player who commands *Applause, Applause*. He declined the order at the door and has to live with it.
+- **Iver Sand** and *Plain Speaking*'s crew of eight died stopping the outbound boat. His engineer Dorry Maddox kept an orange tree.
+- **Jessamy Vail**: a game champion turned infantry commander. Her formation, "the Mire", is raid veterans (Bryn Halloran, Tiber Osk, Sunniva Teague, the drone Ostler) plus recruits (the surgeon Merel Asante), with *Cobble* kettles. Hollowmere raid D1190–1205. Sunniva died at the ferry's stern.
+- **Saskia Holm**: a raid veteran with a burn scar from holding a hatch. She commanded the bait lighter *Earnest Money* (40 volunteers; Pell's instrument faked a Mind's signature).
+- **Wenna Faro**: logistician, a big fair woman of about two hundred. She wanted to evacuate; she lost the argument, and her letter went home unedited beside Hennike's.
+- **Ada Penhale**: a bookbinder and the *Draught Excluder*'s late-watch face. She refused the written contingency with "I don't consent". The refusal was honoured, and the cost is in her book and Hennike's.
+- **Kamaru**: at Tallow (D965), 212 people and 23 drones were lost. He dropped the creel by hand.
+- ***Penny*** (*Kept Anyway*): wrote its fire tables ahead. Had a tight-beam on the bait's bridge and didn't use it. The 4% spoke on the open channel in its voice and asked for "the what". *Penny* has not answered and has not decided not to. Orla Tenn gave it a jar with a dent, made on the watch.
+- **Hennike**: signed for the Model 3s and owns the cost. Her book now holds the 23 bait volunteers, the 60 of the Mire, the 41 Wherry III crew and 1,380 of the ferry's people.
+
+**Kin:** the cutter *Small Change* saw the Tallow barge. Ninety-Four ruled the warning late, and the settlement was one fauna lineage given whole (*SLUICE*).
+
+**Imperium:**
+- **Casimir Vant**, rogue trader of *Lawful Increase*: owns a rediscovered pattern of 41 vellum sheets. Magos Hesk's certification swallowed it into canon (the Mechanicus monopoly at work). He keeps an ivory card from "Lady Imarre" (Ilsabet), unused.
+- **Lio**: Port Sarne's nine-day examination found "no trace". She was told about Book Three's interval and told Kroll. Vask, a confessor, keeps her knives under seal.
+- **Kroll**: asked Darrow, "as the courtesy", to come to the door. **Darrow** brought the *Sanction*, which lost something over 400.
+
+**Chaos:**
+- **Phaedris Lume**, Warpsmith of the *Unmaking Hand*: he stole Ossuan's 206 dead knives through Hesper Quine's forged writ, turned the Model 3s, and died to a no-code round at the door. His captured Culture runner was let finish wiping itself.
+- **The Bitter Cord** (strike cruiser *Oath Undone*) read painted lineages.
+- **The Prince's** envoy is Ilsabet of the *Velvet Hour*. The 4% speaks through her.
+
+**Aeldari:** Saedhir warned at D1262 and offered five ships. His Commorragh offer is one merchant's name, and "it does not expire". On Tallow: "ask me again".
+
+**Necrons:** Ankhaset answered the petition; the court sits nine of twelve.
+
+### Open threads for Book Five
+The 4%'s question; the vote at home; how the enemy knew Ketterick; the Commorragh name; Vant's card; Ankhaset's court; Saedhir's "ask me again".
