@@ -24,7 +24,7 @@ So far the volunteers act mostly from duty, with some boredom. In revision, mix 
 
 - Disguised goods carry no Culture signature of any kind. Battlefield debris, such as a lost warbot whose isotopes are too pure (Book Three ch09), is fair evidence for the Imperium to find. That is the Culture losing something, not the Culture being careless.
 - Help that lowers deaths without raising the food supply creates a population surge, then hunger a generation later. The Imperium's answer to the hunger is a bigger tithe. Health aid comes paired with productivity or work, or the story shows what that costs.
-- The Culture's technology is a limited currency. It is shared on purpose and traded, never dumped.
+- The Culture's technology is a limited currency. It is shared on purpose and traded. Sharing is allowed, sometimes on a large scale, but technology is never a deus ex machina that fixes humanity and makes the Imperium kinder. The root problem is the Mechanicus's monopoly on technology and its refusal to innovate, not a lack of technology.
 
 ## Proposed, not yet agreed
 
