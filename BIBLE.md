@@ -442,9 +442,15 @@ Twenty-two chapters in four parts: In for a Penny, Spread Thin, Under the Dust, 
 
 ## 11. Book Four: *Hard Currency*
 
-Twenty-two chapters in four parts: Answerable, Own Goal, Cheap at the Price, Hard Currency. The book runs from D640 to the door on D1312, with a coda at D1361. `books/04-hard-currency/DECISIONS.md` holds the calendar, the counts and the ship names; its chapters outrank this summary.
+Twenty-two chapters in four parts (about 96,000 words after revision 2): Answerable, Own Goal, Cheap at the Price, Hard Currency. The book runs from D640 to the door on D1312, with a coda at D1361. `books/04-hard-currency/DECISIONS.md` holds the calendar, the counts and the ship names; its chapters outrank this summary.
 
 ### New rules (fixed for the series)
+- **The Reading** (home): millions of Minds and far more people on everything that comes through the door. Data from this side is read in *cold rooms* (matter-only, no link out, dropped into a sun afterwards). Home can't touch the warp, which is why it can think about it at full speed. Its guide in ch02 is Ione Wenlock.
+- **The Bench** (this side): about 400 volunteers who run home's experiments by hand, quietly. Two died at Pinfold, D598 (Tamsin Halse, Ennis Marl); samples are now handled by dumb manipulators through a wall.
+- **Veil tables** in dumb sensors see through Aeldari holofields from D779; Saedhir knows it and has hardened his terms (a gun laid on his ships counts as fired). **Witnessed code** (D1066): proven programs, no single input decides. After Ketterick (D1120) beat two optical witnesses, a non-light witness came on D1189. **Home's folds**: the first (D1025) rang under load and stays at the Attic for trials; the second (D1148) is clean, at the Seam Station.
+- **No trick works twice**; Chaos spends each trick once and goes where learning hasn't reached. Lume: "So we spend each thing once."
+- **The Mechanicus**: Hesk's caution is reasoned ("We don't improve. We find."). Swallowing Vant's pattern also spreads it, to three sectors by D1271.
+- **Escalation seeded for Book Five**: Saedhir's sheet (ch21) says everything in the warm place will know what lies behind the door. Darrow's letter (ch19) goes to the Ordos.
 - **Minds write ahead.** A slow Mind writes programs in the fold or at a hundredth: fire tables, engagement logic, whole lineages, launch cards, threat boards. These are loaded into unnetworked dumb machines that run at full speed. It is a habit learned here; at home Minds thought everything live. Programs cannot improvise, and an enemy who reads one beats it. People are the improvising layer.
 - **Edge command.** Crews decide in the fight; Minds set doctrine beforehand and read the record afterwards.
 - **Fear carries.** A frightened crowd is about three times as loud in the warp, and the noise feeds itself.
