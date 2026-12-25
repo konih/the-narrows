@@ -496,3 +496,33 @@ Twenty-two chapters in four parts (about 96,000 words after revision 2): Answera
 
 ### Open threads for Book Five
 The 4%'s question; the vote at home; how the enemy knew Ketterick; the Commorragh name; Vant's card; Ankhaset's court; Saedhir's "ask me again".
+
+## 12. Book Five: *Open Secret*
+
+Twenty-two chapters in four parts (about 98,800 words): Received, Asylum, Price, Open Secret. The book runs from the D1353 breath to the door on D1722, with a coda at about D1765. `books/05-open-secret/` holds the chapters, PLAN, DECISIONS (cast, calendar, ledgers, evidence chain) and notes.
+
+### New rules (fixed for the series)
+- **The jailer's terms.** The Aeldari guard the door. They fire only down an agreed corridor, and only on targets with their shields down. Every crated Mind inside the circle is declared to them. A Mind that refuses loses its escort, not its place in the queue. Ithrenne judges by eye; her runes are dark at this door.
+- **The Pause and the four seconds.** When a crew stops together and listens for a cue, the mutters fall. Across ten sites, still crews went quiet about four seconds before an unpredictable bar. What listens with them is unknown, and stays unknown.
+- **The carriage audit.** The expedition's own learning reflex made the paper trail that was sold. Learning is a surface.
+- **The Bargain (home vote, D1718).** Keep 50.8%; the Bargain 57.3%. It bans planting finds through intermediaries. A rescue slot is kept on every breath. One narrow disclosure to a named Imperial command is allowed, only to prevent mass harm, after cheaper measures are tried and recorded. Refuge kits, drawn at home and matter only, give about 265,000 places a year at full rate. The Bench was cut to a third to pay for them.
+- **One named undertaking.** A standing lamp channel with the *Sanction of Vell*. There is no channel to the Imperium.
+- **Ketterick answered.** The leak was spoilt tug orders, sold as scrap by weight (*Penny*, D1433). The dispatch desk is shut, and spoilt sheets are melted on site.
+- **Tavrine's two seconds.** They were one picket captain's choice. Her name is no longer spoken.
+
+### People: new and changed
+- **Wenlock** (home POV), the Reading's guide. Her son **Emrys** keeps a tide-garden on Teshry, lost his berth to the Bargain, and signed on to build refuge kits.
+- **Mira Hathe**, a psyker escaped from Eskeby, works on the Bench. Her stop at Linhay set off the audit. Her brother **Cal** was sold at Hollowmere, listed as "sound" and sold on.
+- **Nessa Quarrie**, a Bench hand, is a guest in Commorragh under a written guest-bond until about D1895. She was the price of the passenger list.
+- **Inquisitor Lucan Threlkeld**, Ordo Xenos, sails on the *Sanction*. His case goes to the Ordo with Hennike's signed admission and a guess marked as a guess: "something aboard them thinks".
+- **Halvard Mace**, enginseer: he tested the soil engine for seventy-two hours and stayed the recall locally, pending the Works council at Kollum.
+- **Amon Crale**, Logis at Coel, carries a third seal: little rooms fitted into one another, with no door out.
+- **Hesk** is exposed by Hennike's admission and was never asked; that cost is in her book.
+- **Kroll** was present at the admission, opened her book, and wrote nothing.
+- **Ulm** of the Red Tithe holds the 38 from skiff eight; he says they are alive.
+
+### Ledger
+D1722: 106 dead (82 people, 24 drones) and 38 taken. Book total: 155 dead and 38 taken. Population 251,040.
+
+### Open threads for Book Six
+Threlkeld's case; the Works council; the 38 taken; Nessa Quarrie's year; Cal; the seal's owner; Kroll's answer; Ankhaset's court; the thousand-year queue.
