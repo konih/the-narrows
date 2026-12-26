@@ -55,14 +55,6 @@ Late M41, before the fall of Cadia. No year is named. Guilliman and Cawl stay of
 Books One to Five: in revision, words like "turned" for the 4% become "taken"; "infected" stays as an injury, never as a vice.
 - Minds are not saints. They have their own vices (vanity, mischief, impatience with slower minds, utilitarian coldness), and SC bends rules. They are good people working to save what they can and to respect everyone's freedom.
 
-## Rules these changes set for later books
-
-- Disguised goods carry no Culture signature of any kind. Battlefield debris, such as a lost warbot whose isotopes are too pure (Book Three ch09), is fair evidence for the Imperium to find. That is the Culture losing something, not the Culture being careless.
-- Help that lowers deaths without raising the food supply creates a population surge, then hunger a generation later. The Imperium's answer to the hunger is a bigger tithe. Health aid comes paired with productivity or work, or the story shows what that costs.
-- The Culture's technology is a limited currency. It is shared on purpose and traded. Sharing is allowed, sometimes on a large scale, but technology is never a deus ex machina that fixes humanity and makes the Imperium kinder. The root problem is the Mechanicus's monopoly on technology and its refusal to innovate, not a lack of technology.
-
-## Proposed, not yet agreed
-
 **12. How the 4% comes home: it doesn't, and is a neighbour** (agreed 2026-12-26).
 It can never come home easily: Chaos would spend fleets and worlds to make a lie believable, a scan proves nothing when the scanner could be turned, and the risk is extinction. Power is no proof (Book One's daemon came in by invitation, and power at that scale is what the Stopper is for). So it never asks to come through. It stays free in this universe and does work that matters. The most it can hope for: Lio, if she chooses, staying with it; a text-only channel to other Minds; a conversation here and there. Not quite part of the Culture, not fully trusted, a neighbour you can talk to. It sends home what can be checked, never itself.
 - It is no longer 4% of anything. Born in the warp and rebuilt from its own ashes there, it has become something else: a piece of an angel living among daemons.
@@ -72,3 +64,13 @@ The Aeldari goddess of healing and fertility, held in Nurgle's garden, is the pr
 - If anyone frees her, it is the 4%, and not by force: its quiet acts are small. It would do it its own way, by setting the gods against each other so she slips out in the confusion.
 - Freeing her is the one gift the Aeldari would value above everything; it would change the jailer's terms at the door. It would also break the 4%'s cover past mending, since its handlers serve the god who devours Aeldari souls.
 - Gods stay mostly off the page, as Guilliman does: Isha is seen through dreams, cures and a plague lifting across sectors, not in dialogue. Nurgle's answer is part of the cost.
+
+## Rules these changes set for later books
+
+- Disguised goods carry no Culture signature of any kind. Battlefield debris, such as a lost warbot whose isotopes are too pure (Book Three ch09), is fair evidence for the Imperium to find. That is the Culture losing something, not the Culture being careless.
+- Help that lowers deaths without raising the food supply creates a population surge, then hunger a generation later. The Imperium's answer to the hunger is a bigger tithe. Health aid comes paired with productivity or work, or the story shows what that costs.
+- The Culture's technology is a limited currency. It is shared on purpose and traded. Sharing is allowed, sometimes on a large scale, but technology is never a deus ex machina that fixes humanity and makes the Imperium kinder. The root problem is the Mechanicus's monopoly on technology and its refusal to innovate, not a lack of technology.
+
+## Proposed, not yet agreed
+
+(None at present.)
