@@ -532,9 +532,11 @@ Threlkeld's case; the Works council; the 38 taken; Nessa Quarrie's year; Cal; th
 ## 13. Agreed after Book Five (2026-12-26)
 
 These override earlier sections where they differ. The detail and reasons are in `RETCONS.md` items 4 to 8.
-- **Cells.** The Culture side has run as cells since the 4% turned. Viewpoint characters see part of the picture and know it.
+- **Cells.** The Culture side has run as cells since the 4% was taken. Viewpoint characters see part of the picture and know it.
 - **Scale.** Bulk freight through the door since D1312; fuel is not scarce. Thinking on this side and absorbed people stay scarce. Growth is vertical: few elite people, ships designed for this universe, winning by information and defeat in detail (RETCONS item 5).
 - **Codeless armour** for the Mire; knife missiles for close work; slow matter against void shields.
 - **Souls.** Every self-aware mind, copied or not, may leave an imprint in the warp. Hypothesis, never confirmed.
 - **Era.** Late M41, before Cadia falls. No year named; Guilliman and Cawl off the page.
 - **Book Six** adds the T'au (the Water-caste offer) and the Necron court in person; no Tyranids.
+- **Minds have souls** and are no more corruptible than people; their door is curiosity and pride (Tzeentch). Hoods and cauls guard against brightness, not weakness. The 4% was taken, not turned, and is a captive (RETCONS item 11).
+- **Psykers**: a receiver plus a technique you *get*, closer to intuition than understanding; open to Minds and drones too. Adult volunteers only; no cloned children (RETCONS item 10).

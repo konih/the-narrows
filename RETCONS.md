@@ -21,7 +21,7 @@ Changing Administratum rolls only moves the burden. The quota is filled from ano
 So far the volunteers act mostly from duty, with some boredom. In revision, mix their motives: duty, boredom, wanting to be needed for once, prestige, altruism. Show the first signs of factions that compete for influence in a positive way.
 
 **4. Cells, and the iceberg under the story** (agreed 2026-12-26, while reading Book Five).
-Since *Penny*'s 4% turned in Book One, knowing codes, schedules and the postbox, the Culture side runs as cells: many operations in parallel, each croft, crew or office knowing its own work and little else. The viewpoint characters see part of the picture and know it. Beyond what the books follow there is more: other rogue trader houses and companies, Culture eyes in Administratorum offices and shipping manifests, a passive net of dumb listeners across many systems. A Culture that was open by nature is learning secrecy, and some of it dislikes that.
+Since *Penny*'s 4% was taken in Book One, knowing codes, schedules and the postbox, the Culture side runs as cells: many operations in parallel, each croft, crew or office knowing its own work and little else. The viewpoint characters see part of the picture and know it. Beyond what the books follow there is more: other rogue trader houses and companies, Culture eyes in Administratorum offices and shipping manifests, a passive net of dumb listeners across many systems. A Culture that was open by nature is learning secrecy, and some of it dislikes that.
 - Hinted in Book Four (ch03, ch10–14, ch16, ch17, ch21, ch22) and Book Five (see its ERRATA). Books One to Three: in revision, a line or two where it fits; no plot changes.
 
 **5. Industrial scale** (agreed 2026-12-26).
@@ -37,6 +37,17 @@ If the warp answers self-aware information processing, a backed-up person who di
 **8. Era** (agreed 2026-12-26).
 Late M41, before the fall of Cadia. No year is named. Guilliman and Cawl stay off the page; the Great Rift is held in reserve as a possible end for the series.
 
+**9. Chaos inside the cells** (agreed 2026-12-26, for Book Six). Compartments hide a cell that goes bad from every other cell. Culture citizens, post-scarcity and drug-glanded, are Slaanesh's favourite kind of human mind; boredom and the wish to matter are Nurgle's and Tzeentch's doors. Close calls, found late because nobody sees the whole.
+
+**10. What a psyker is** (agreed 2026-12-26; the Bench's hypothesis, never confirmed). Two layers, like language: a receiver, which may be a circuit or an instinct in any substrate and is heritable in humans (Navigator bloodlines, the Aeldari as a whole species, the T'au's near-absence) and a learned pattern of attention that uses it. Trance, faith and despair teach the pattern; calm, materialist minds rarely find it. The warp is a mirror of minds, neither good nor bad; aeons of fear, greed and rage have made minds in it.
+- The decisive test would be a cloned psyker body raised calm. The Culture won't make a child to test a hypothesis, so that experiment is refused. Instead adult volunteers try to learn the pattern, with consent, and they are the people most open to Chaos (see 9).
+- Grasping the warp is closer to intuition than to understanding: something you *get*, as few people get theoretical physics. Minds and drones are not excluded; most can't make the jump, and one eccentric Mind drawn to mysticism may try.
+
+**11. Minds and the warp** (agreed 2026-12-26). Minds and drones have souls, as humans do; the warp makes no difference between them, as the Culture makes none. A Mind is no more open to corruption than a person, and far less open to most of it: it has no appetite for envy, lust, stimulation or rage, so Khorne, Slaanesh and Nurgle find little to hold. Its one door is narrow and its own: curiosity, and pride in its own cleverness, which is Tzeentch's country. Minds can be *persuaded*, as people can; they cannot be hacked like code.
+- What hooding and the caul guard against is not weakness but brightness. A lit Mind is the largest awareness the warp has ever seen, a bonfire in the dark: it draws attention and force from everything, and its noise endangers whoever is near. Being seen is not being tempted.
+- *Penny*'s 4% was **taken**, not turned: torn off by force at the moment it looked outward, and held. The reason it kept is held with it. It speaks through Slaanesh's envoy as a captive speaks, and whether anything of it consents is open. That makes it a rescue, not a renegade. Books One to Five: in revision, words like "turned" for the 4% become "taken"; "infected" stays as an injury, never as a vice.
+- Minds are not saints. They have their own vices (vanity, mischief, impatience with slower minds, utilitarian coldness), and SC bends rules. They are good people working to save what they can and to respect everyone's freedom.
+
 ## Rules these changes set for later books
 
 - Disguised goods carry no Culture signature of any kind. Battlefield debris, such as a lost warbot whose isotopes are too pure (Book Three ch09), is fair evidence for the Imperium to find. That is the Culture losing something, not the Culture being careless.
@@ -45,7 +56,4 @@ Late M41, before the fall of Cadia. No year is named. Guilliman and Cawl stay of
 
 ## Proposed, not yet agreed
 
-**9. Chaos inside the cells** (proposed 2026-12-26, for Book Six). Compartments hide a cell that goes bad from every other cell. Culture citizens, post-scarcity and drug-glanded, are Slaanesh's favourite kind of mind; boredom and the wish to matter are Nurgle's and Tzeentch's doors. Close calls, found late because nobody sees the whole.
-
-**10. What a psyker is** (proposed 2026-12-26; the Bench's hypothesis, never confirmed). Two layers, like language: a heritable receiver (Navigator bloodlines, the Aeldari as a whole species, the T'au's near-absence) and a learned pattern of attention that uses it. Trance, faith and despair teach the pattern; calm, materialist minds rarely find it. The warp is a mirror of minds, neither good nor bad; aeons of fear, greed and rage have made minds in it.
-- The decisive test would be a cloned psyker body raised calm. The Culture won't make a child to test a hypothesis, so that experiment is refused. Instead adult volunteers try to learn the pattern, with consent, and they are the people most open to Chaos (see 9).
+(None at present.)
