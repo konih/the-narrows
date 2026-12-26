@@ -65,6 +65,16 @@ The Aeldari goddess of healing and fertility, held in Nurgle's garden, is the pr
 - Freeing her is the one gift the Aeldari would value above everything; it would change the jailer's terms at the door. It would also break the 4%'s cover past mending, since its handlers serve the god who devours Aeldari souls.
 - Gods stay mostly off the page, as Guilliman does: Isha is seen through dreams, cures and a plague lifting across sectors, not in dialogue. Nurgle's answer is part of the cost.
 
+**14. The endgame: the warp crosses** (agreed as a direction 2026-12-26; about twenty years after a won battle).
+A great battle at the door; the Culture wins and thinks it has. Somebody is greedy, and the warp passes and replicates itself on the far side, slowly, not at once. Whole civilisations die as the Aeldari did. The Culture struggles and adapts: its Minds, already half in hyperspace, become warp entities, the physically present gods of the Culture, who neither ask for worship nor need it. The unasked gratitude and love of a trillion people is a force there too.
+- The warp is a mirror of all minds in a galaxy. In the Culture's galaxy the four find little purchase: no disease for Nurgle; post-scarcity freedom, long since bored of excess, for Slaanesh; understanding instead of ritual for Tzeentch; nothing for Khorne in people who play sport and are copied if they die by accident. There the warp takes a gentler form, nearer its first purpose. The Minds see that by working for the good and uplift of every conscious being, they kept their galaxy from becoming a slaughterhouse where sins have bodies.
+- *Author's additions:*
+  - **The mirror reflects conditions, not virtue.** The 40k galaxy is dark because of what millions of years of scarcity, war and fear did to everyone in it, not because its people are worse; a hive child is hopeless, not sinful. So the ending says the dark is *fixable*: change the conditions and the warp changes. That ties the endgame back to uplift from within and keeps it from reading as "we were better".
+  - **The footholds are other peoples.** The Culture's galaxy holds cruel and zealous civilisations; the warp finds them first. Those are the civilisations that die.
+  - **The veterans are the vector.** Culture citizens on this side learn scarcity, toil, fear of death and fighting to survive. The people we followed carry that home. The greed that opens the door should be the Culture's own, probably curiosity (Tzeentch's door), not an Imperial's.
+  - **The 4% is the teacher.** The only Mind that already gets the warp, over its text-only channel, teaches the Minds to become what they must. The neighbour who could never come home is the one home needs. Home, which could think at full speed because it couldn't touch the warp, loses that advantage the day the warp arrives.
+  - Open: whether the Sublimed, which the Reading suspects made the warp, take notice.
+
 ## Rules these changes set for later books
 
 - Disguised goods carry no Culture signature of any kind. Battlefield debris, such as a lost warbot whose isotopes are too pure (Book Three ch09), is fair evidence for the Imperium to find. That is the Culture losing something, not the Culture being careless.
