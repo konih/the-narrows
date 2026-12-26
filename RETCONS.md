@@ -1,4 +1,4 @@
-# Retcons: agreed changes to Books One to Three
+# Retcons: agreed changes to earlier books
 
 Books One to Three are a working draft. Before publication they get a revision pass, and this list says what that pass changes. Each book's `ERRATA.md` covers small continuity slips; this file covers story-level decisions made after the fact. Later books are written as if these changes have already been made.
 
@@ -19,6 +19,22 @@ Changing Administratum rolls only moves the burden. The quota is filled from ano
 
 **3. Culture citizens are not one temperament** (Books One to Three).
 So far the volunteers act mostly from duty, with some boredom. In revision, mix their motives: duty, boredom, wanting to be needed for once, prestige, altruism. Show the first signs of factions that compete for influence in a positive way.
+
+**4. Cells, and the iceberg under the story** (agreed 2026-12-26, while reading Book Five).
+Since *Penny*'s 4% turned in Book One, knowing codes, schedules and the postbox, the Culture side runs as cells: many operations in parallel, each croft, crew or office knowing its own work and little else. The viewpoint characters see part of the picture and know it. Beyond what the books follow there is more: other rogue trader houses and companies, Culture eyes in Administratorum offices and shipping manifests, a passive net of dumb listeners across many systems. A Culture that was open by nature is learning secrecy, and some of it dislikes that.
+- Hinted in Book Four (ch03, ch10–14, ch16, ch17, ch21, ch22) and Book Five (see its ERRATA). Books One to Three: in revision, a line or two where it fits; no plot changes.
+
+**5. Industrial scale** (agreed 2026-12-26).
+The door passes about 2 Mt a breath. Since home answered *full* after D1312, hulls, armour, munitions and fuel arrive in bulk. The antimatter shortage of Books One and Two is over. What stays scarce on this side is thinking (a lit Mind is seen; networking is loud) and people who stay absorbed under fire. The Culture grows by one order of magnitude in Book Six and more later, and is still small against any one of the galaxy's powers: it has fewer people here than serve on one large Imperial warship.
+
+**6. Codeless armour and old weapons** (agreed 2026-12-26, for Book Six).
+The Mire gets power armour without code: a design with no code cannot be turned. Knife missiles return to close work. Void shields are beaten with slow matter (spindles, the hammer) at scale. Nothing retcons a battle: the Culture did not hold weapons back while its people died.
+
+**7. Souls** (agreed 2026-12-26, for Book Six).
+If the warp answers self-aware information processing, a backed-up person who dies here leaves an imprint in the warp, and so do drones and Minds; the copy that wakes at home has its own. In the books this stays the Bench's hypothesis, never confirmed. The Aeldari care whether a backup escapes Slaanesh.
+
+**8. Era** (agreed 2026-12-26).
+Late M41, before the fall of Cadia. No year is named. Guilliman and Cawl stay off the page; the Great Rift is held in reserve as a possible end for the series.
 
 ## Rules these changes set for later books
 

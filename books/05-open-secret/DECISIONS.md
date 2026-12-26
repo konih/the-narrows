@@ -252,7 +252,7 @@ Key dates used in "Where": **D1394** (protocol breath), **D1476** (Ithrenne arri
 - **In-system**: *Fair Shares* crosses the Station to the Lee in 26 h; a skiff in about 2 h.
 
 ### The bottleneck (fixed)
-The door opens every 41 days and passes about 6,500 people a breath, a few crated Minds and some thousands of tonnes. People cannot scale through it. Information can: designs, drawings, programs written ahead, the Reading's answers. So the expedition's reach beyond its 250,000 must come through other hands: the Kin's hulls, Vant's money, Hesk's forges, the Aeldari's guns. Every one of those hands has its own interest and its own law. That is the book's arithmetic.
+The door opens every 41 days and passes about 6,500 people a breath, a few crated Minds, and bulk freight up to the gauge's limit of about 2 Mt and 1.1 km of hull (Book Three ch03). Matter scales; people cannot. The 1,500 t held for rescue is ferry lift kept free on every breath, and the Bench is cut to a third in *berths*, which are the scarce thing. Information can: designs, drawings, programs written ahead, the Reading's answers. So the expedition's reach beyond its 250,000 must come through other hands: the Kin's hulls, Vant's money, Hesk's forges, the Aeldari's guns. Every one of those hands has its own interest and its own law. That is the book's arithmetic.
 
 ---
 

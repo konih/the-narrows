@@ -526,3 +526,15 @@ D1722: 106 dead (82 people, 24 drones) and 38 taken. Book total: 155 dead and 38
 
 ### Open threads for Book Six
 Threlkeld's case; the Works council; the 38 taken; Nessa Quarrie's year; Cal; the seal's owner; Kroll's answer; Ankhaset's court; the thousand-year queue.
+
+---
+
+## 13. Agreed after Book Five (2026-12-26)
+
+These override earlier sections where they differ. The detail and reasons are in `RETCONS.md` items 4 to 8.
+- **Cells.** The Culture side has run as cells since the 4% turned. Viewpoint characters see part of the picture and know it.
+- **Scale.** Bulk freight through the door since D1312; fuel is not scarce. Thinking on this side and absorbed people stay scarce.
+- **Codeless armour** for the Mire; knife missiles for close work; slow matter against void shields.
+- **Souls.** Every self-aware mind, copied or not, may leave an imprint in the warp. Hypothesis, never confirmed.
+- **Era.** Late M41, before Cadia falls. No year named; Guilliman and Cawl off the page.
+- **Book Six** adds the T'au (the Water-caste offer) and the Necron court in person; no Tyranids.
