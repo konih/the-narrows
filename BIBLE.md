@@ -538,5 +538,5 @@ These override earlier sections where they differ. The detail and reasons are in
 - **Souls.** Every self-aware mind, copied or not, may leave an imprint in the warp. Hypothesis, never confirmed.
 - **Era.** Late M41, before Cadia falls. No year named; Guilliman and Cawl off the page.
 - **Book Six** adds the T'au (the Water-caste offer) and the Necron court in person; no Tyranids.
-- **Minds have souls** and are no more corruptible than people; their door is curiosity and pride (Tzeentch). Hoods and cauls guard against brightness, not weakness. The 4% was taken, not turned, and is a captive (RETCONS item 11).
+- **Minds have souls** and are no more corruptible than people; their door is curiosity and pride (Tzeentch). Hoods and cauls guard against brightness, not weakness. The 4% was deceived, not corrupted: a fragment without judgement, told it was saving people it loved. It knows it can't be trusted, understands the warp better than anyone on the Culture side, and cannot rejoin *Penny* (RETCONS item 11).
 - **Psykers**: a receiver plus a technique you *get*, closer to intuition than understanding; open to Minds and drones too. Adult volunteers only; no cloned children (RETCONS item 10).
