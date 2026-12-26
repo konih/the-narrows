@@ -45,4 +45,7 @@ Late M41, before the fall of Cadia. No year is named. Guilliman and Cawl stay of
 
 ## Proposed, not yet agreed
 
-(None at present.)
+**9. Chaos inside the cells** (proposed 2026-12-26, for Book Six). Compartments hide a cell that goes bad from every other cell. Culture citizens, post-scarcity and drug-glanded, are Slaanesh's favourite kind of mind; boredom and the wish to matter are Nurgle's and Tzeentch's doors. Close calls, found late because nobody sees the whole.
+
+**10. What a psyker is** (proposed 2026-12-26; the Bench's hypothesis, never confirmed). Two layers, like language: a heritable receiver (Navigator bloodlines, the Aeldari as a whole species, the T'au's near-absence) and a learned pattern of attention that uses it. Trance, faith and despair teach the pattern; calm, materialist minds rarely find it. The warp is a mirror of minds, neither good nor bad; aeons of fear, greed and rage have made minds in it.
+- The decisive test would be a cloned psyker body raised calm. The Culture won't make a child to test a hypothesis, so that experiment is refused. Instead adult volunteers try to learn the pattern, with consent, and they are the people most open to Chaos (see 9).
