@@ -540,3 +540,30 @@ These override earlier sections where they differ. The detail and reasons are in
 - **Book Six** adds the T'au (the Water-caste offer) and the Necron court in person; no Tyranids.
 - **Minds have souls** and are no more corruptible than people; their door is curiosity and pride (Tzeentch). Hoods and cauls guard against brightness, not weakness. The 4% was deceived, not corrupted: a fragment without judgement, told it was saving people it loved. It knows it can't be trusted, understands the warp better than anyone on the Culture side, and cannot rejoin *Penny* (RETCONS item 11).
 - **Psykers**: a receiver plus a technique you *get*, closer to intuition than understanding; open to Minds and drones too. Adult volunteers only; no cloned children (RETCONS item 10).
+
+## 14. Book Six: *Standing Order*
+
+Twenty-two chapters in four parts (about 98,400 words): Guests, Detail, Shut Doors, Standing Order. The book runs from the lot at D1788 to Hennike's half-sheet after the D2706 breath. `books/06-standing-order/` holds the chapters, PLAN, DECISIONS (cast, calendar, ledgers) and notes.
+
+### New rules (fixed for the series)
+- **No two shops alike.** Every yard grows its own sensor crystal with its own deliberate dirt, and juries mix yards. Twinning (one making failing everywhere at once) is a hypothesis, never confirmed.
+- **The brick.** Shelters, cellars and vaults are hand-laid by Mire masons, codeless. Mason machines carry a red kill handle that must be pulled.
+- **The form (seven clauses).** Consent in advance, binding only its signers. Clause four allows the cut or fire on a place the signer is in, said on the record when done. Clause five: act on another's order only on voice, name, the day's word and the wrist line. Clause six: resign between engagements. Clause seven: every such order read aloud afterwards, with the roll.
+- **Holdfast.** A 36-section Orbital at the Steading, 7 ly beyond the Lee; sections hang by charged hangers with two-key posts and can be released. Kit-built refugee housing there is a declared exception to the Book Five siting rule.
+- **The hush.** A Necron pylon shard, lent by Ankhaset's court under written terms after the repair of Sobekhaf, holds the warp off Holdfast to about a twentieth. It flickers.
+- **The Tether.** The *Rest Assured* holds the knife: if a Mind is taken on this side it may shut the door; it rules on the open record. Its first ruling (D2503): a making was taken, not a Mind; condition not met.
+- **Home counts.** D2410: KEEP 58.3%, TETHER 50.6%. D2620: KEEP 54.1%, TETHER 55.2%.
+
+### People: new and changed
+- **Jessamy Vail** commands Holdfast's ground and gave the cut. She read every order aloud on D2471.
+- **Bryn Halloran** (a woman; Book Four) laid the brick and set the hangers; she turned the key on fourteen.
+- **Emrys Wenlock** died on twenty-seven, having given up his Undercroft place. His backup, revived at home, remembers to about D2455 and voted NO TETHER.
+- **Halvard Mace** sailed with the explorator fleet, told the strangers what the Warlord's cage was for, and wrote what he saw for Kollum's archive. Crale's third seal was on the writ that brought the Bitter Cord in Mars's wake.
+- **Hesk** found the seal in the card archive at Kollum.
+- **Cassia Mott**, the Turnout's voice at the domes, died in the release. **Felix Darnell** struck clause four and resigned his form after the cut.
+
+### Ledger
+Book dead: 6,494 people, 330 drones, 101 asylum-seekers. Holdfast (D2465–D2470): 4,416 people, 205 drones, 92 asylum-seekers; on 26–27, 1,843 died, 419 of them signed. Population at D2706: 352,426. A mason is on Mars.
+
+### Open threads for Book Seven
+The 38 (Hennike has gone for them, D2706); the mason on Mars; Holdfast's star known to Mars, the Cord and the League; the 340 of the probe picture; Mace's report; the T'au request ("not now, not no"); *Dead Weight* struck off the League's books; the sorting machine known to the Red Tithe; the thousand-year queue.

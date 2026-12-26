@@ -25,3 +25,7 @@ Books One to Three are a working draft. `RETCONS.md` lists the story changes agr
   - `notes.md`: new rules (crowds are heard, spread thin, the fold, Kin tide tables, Necron law), the new arithmetic, inventions and open threads.
   - `ERRATA.md`: the deliberate lore bends, what the critiques found, what was fixed, and what was left.
   - `PLAN.md`: the plan, revised after critique. It contains spoilers.
+- **Book Six: Standing Order.** See `books/06-standing-order/`: twenty-two chapters in four parts, about 98,400 words.
+  - `notes.md`: new rules (no two shops alike, the brick, the seven-clause form, the cut, the hush, the Tether), what was settled, and open threads.
+  - `ERRATA.md`: what was left and why.
+  - `PLAN.md`: the plan, revised after critique. It contains spoilers.
