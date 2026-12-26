@@ -63,4 +63,8 @@ Books One to Five: in revision, words like "turned" for the 4% become "taken"; "
 
 ## Proposed, not yet agreed
 
-(None at present.)
+**12. How the 4% comes home** (proposed 2026-12-26; the reader and the author disagree, open).
+Agreed: it can never come home easily. Chaos would spend fleets and worlds to make a lie believable, a scan proves nothing when the scanner could be turned, and the risk is extinction, so the best it can hope for at the door is quarantine for ever.
+- *Reader's proposal:* it grows powerful enough that it could plainly have forced its way in, and doesn't. That restraint is the one irrefutable proof.
+- *Author's objection:* in this setting, asking is the dangerous way in. Book One's daemon came in through the Open Hand, by consent; a power that could force the door but asks to be let in is what an invitation-seeking god looks like. And power at that scale is what the Stopper is for: the more it could force, the likelier home is to close the door for good.
+- *Author's counter-proposal:* the only proof is a cost it pays for nothing. It never asks to come through. It sends home what can be checked (proofs, physics, predictions) and never itself. Home answers not with entry but with recognition: the Culture counts it a citizen where it is, because citizenship in the Culture is not a place. Perhaps, much later, a home on this side under witness (the fold, a text-only keyhole, chosen by itself).
