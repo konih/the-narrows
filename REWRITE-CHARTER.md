@@ -37,7 +37,11 @@
 - **Two halves, mirrored.** **[agreed]** First the Culture visits the 40k galaxy; after the fall of home, the 40k galaxy visits the Culture's. Nurgle's plagues in the civilisations the Culture protects; an ork WAAAGH through a door a mek believed into existence (a stick, chewing gum, half a cruiser's warp drive, a shaman's head), horror for a young civilisation with no defences. Use orks sparingly and with both edges.
 - **The Culture is never existentially threatened.** **[agreed]** Its numbers carry it even under the physics limits. **[author]** So the stake is not "will it survive?" but "what of it survives?": its pluralism after screening, its consent after the undecided hand, its innocence after its own exterminatus.
 - **The Minds come back,** **[agreed, option]** for example in a stolen Necron-design pocket dimension: full speed inside, out of the warp's reach, a narrow data channel to the world. **[author]** An oracle in a box, bottlenecked by bandwidth; costs are isolation for the Mind and the channel as the obvious target.
-- **The finale** **[agreed]** is the decisive battle with the warp, after a long war of attrition, both sides bringing everything they have.
+- **Two acts.** **[agreed]** Act I ends with the decisive battle against Chaos after a long attrition, the Culture's win, and the warp contamination reaching home. Act II is more classic Culture-novel in style: for example Special Circumstances helping a civilisation at 1950s technology against an ork invasion without intervening from above.
+- **The ending is open: see where it leads.** **[agreed]** Options:
+  - **Not** a full-scale Imperial attack on the Culture. **[agreed]**
+  - A coalition (Aeldari, perhaps T'au) striking into the warp to free the Aeldari goddess, which as total war (wiping every Chaos world) is very un-Culture. **[author]** A narrow version may suit: a precise raid with a single objective (I believe Isha is held by Nurgle; check canon). The debate over burning the Eye, held in the fixed form and decided against, could itself be a climax.
+  - Warp-dampening pylons at scale and slow uplift of the T'au and the Imperium, with some Necron and Aeldari problems solved: the most Culture-like ending. **[author]** Building the pylons is the provocation: a network that dampens the warp threatens every god, so Chaos must come to the Culture, and the last battle is defending the building.
 - **The warp reaches home early,** which makes stealing Necron dampening an urgent need, not an opportunity.
 
 ### 0.4 How the Culture decides
