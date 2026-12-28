@@ -77,7 +77,7 @@ Parameters change only on the page, with a cause, a cost and a version name read
 | Void-shield recovery | seconds to minutes after collapse | — |
 | Antimatter press | ~3 warheads/month | energy access |
 | Door | 2 Mt/month, 1.1 km hull | never |
-| Loss rate against replacement rate | losses (colonies, ships, people, citizens who leave) exceed replacement in the vulnerable phase | **[agreed]** the moment replacement first overtakes loss is the series' hinge; kept in the ledger every book |
+| Loss rate against replacement rate | losses (colonies, ships, people, citizens who leave) exceed replacement in the vulnerable phase | **[author]** the moment replacement first overtakes loss is the series' hinge; kept in the ledger every book |
 | Interstellar speed here | **[agreed]** Culture engines are at least Necron-grade: reliable and fairly quick, but they stay in hyperspace or the warp's fringes and can't navigate the warp itself. On average a little faster than Imperial or Chaos ships; warp travel's randomness means those sometimes win a race. **[author]** Culture arrival times are predictable, which an enemy can use for ambushes | engine and dampening work |
 
 ### 0.7 The adaptation cycle
