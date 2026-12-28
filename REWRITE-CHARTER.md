@@ -40,6 +40,7 @@
 - **Minds model; they don't foresee.** Statistics at scale: production, populations, relative offensive power. A hundred thousand simulations of a battle give a distribution and an average, not the result. A Mind commander's art is choosing under variance.
 - **Why Minds get surprised:** they know the odds, not the person (they can predict that a cult will form somewhere among a million people, not who will start it); rare outcomes happen (Tzeentch lives in the tails; Aeldari foresight is strongest exactly there); their priors were learned under another physics; and information is denied to them. Every Mind mistake traces back to one of these, visibly.
 - **Minds are still far beyond humans** (roughly ten thousand times the processing, with a subjective experience of the order of a million human years for an old Mind) even when slowed. They fight by ruse inside ruse: feigned surrenders, false returns, feigned retreats. **[author]** Ruses work only on enemies who reason about them. Khorne's berserkers don't take a feint, orks don't care that a retreat is false, Tyranids read nothing, and Tzeentch is the god of schemes. Each enemy's mindset decides which tricks work, and sometimes the enemy forces attrition.
+- **Against foresight.** **[agreed]** Chaos sorcerers and Tzeentch see some futures. Minds see odds; sorcerers see decisions. A planned deception is itself a decision and can be seen, so the Minds win with a real sacrifice (the sorcerer correctly foresees a real victory) and leave the decisive act undecided: a person in front of the red button who hasn't chosen, a coin flip, a commander given discretion and not the plan. **[author]** The sacrificed can't be told without their choices becoming visible; the Culture's answer is volunteers who consent in advance to a role they won't be told about, and some Minds refuse even that. Stop the recursion at two levels; Tzeentch's own schemes contradict each other, so he is the one who goes too deep.
 - **Hyper-competent command against a much superior force.** The reader should always be able to see the trick afterwards.
 
 ### 0.5 Fixed rules: physics and limits that never change
@@ -76,6 +77,7 @@ Parameters change only on the page, with a cause, a cost and a version name read
 | Void-shield recovery | seconds to minutes after collapse | — |
 | Antimatter press | ~3 warheads/month | energy access |
 | Door | 2 Mt/month, 1.1 km hull | never |
+| Loss rate against replacement rate | losses (colonies, ships, people, citizens who leave) exceed replacement in the vulnerable phase | **[agreed]** the moment replacement first overtakes loss is the series' hinge; kept in the ledger every book |
 | Interstellar speed here | **[agreed]** Culture engines are at least Necron-grade: reliable and fairly quick, but they stay in hyperspace or the warp's fringes and can't navigate the warp itself. On average a little faster than Imperial or Chaos ships; warp travel's randomness means those sometimes win a race. **[author]** Culture arrival times are predictable, which an enemy can use for ambushes | engine and dampening work |
 
 ### 0.7 The adaptation cycle
