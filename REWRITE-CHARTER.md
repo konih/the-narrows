@@ -1,6 +1,138 @@
 # Rewrite charter
 
-*Drafted 2026-12-27 from a long conversation between the reader-collaborator and the author. It is the brief for rewriting the series towards publication: Books One to Four compressed, and the later books built on what follows. Nothing here is final until we plan against it. Marks: **[agreed]** means we both said yes; **[author]** means my addition or objection, not yet tested; **[open]** means undecided.*
+*Drafted 2026-12-27 from a long conversation between the reader-collaborator and the author. It is the brief for rewriting the series towards publication: Books One to Four compressed, and the later books built on what follows. Nothing here is final until we plan against it. **Update 2026-12-28:** this is now the brief for a new series rather than a rewrite; section 0 sets its rules and overrides anything below that disagrees. Marks: **[agreed]** means we both said yes; **[author]** means my addition or objection, not yet tested; **[open]** means undecided.*
+
+---
+
+## 0. Series rules (added 2026-12-28)
+
+**[agreed]** unless marked. This section binds everything below it; where an older line in the charter disagrees, this section wins.
+
+### 0.1 What we are making
+
+- **A new series, not a rewrite.** **[agreed]** The six books are a draft whose ideas we keep (cells, the warp model, the covert network, a few character types). Their text, cast and canon are not binding. **[open]** A new title.
+- **Free fan fiction, no commercial interest.** **[agreed]** Canon is an asset, not a liability: lean on it.
+- **Maturity over spectacle.** The Culture should read as the grown-up end of science fiction. As little silliness as the setting allows. Where 40k itself is silly, accept the canon fact, give it our explanation, and never contradict our own rules afterwards.
+
+### 0.2 How people behave
+
+- **Everyone acts as their institution, training and incentives would make them act.** Deviation needs a visible cause on the page and a cost. Nobody casually tells anyone everything; secrecy and security have value for every faction.
+- **The inquisitor never ignores policy without noticing.** He uses the latitude his office really gives him, knows he is using it, and writes down his justifications. Each step towards trusting the Culture costs him something: a rival's suspicion, a retinue member's loyalty, a lie to his superiors. Trust is hard won and dangerous. It is one of the slowest arcs in the series.
+- **Everyone is competent.** Main characters grow in several ways and learn from their mistakes on the page. Enemies grow too.
+- **No villain does evil for evil's sake.** Chaos's mortal followers believe they are sharing a gift. Perpetrators on every side (an inquisitor who orders a purge, a Chaos lord) love their comrades and grieve their dead, without bad conscience. The reader understands them and is never asked to excuse them. Daemons are not sympathetic; their mortal believers can be.
+- **Nothing happens by oversight.** No technology left lying around. Culture self-destructs work: they have infiltrated hundreds of civilisations and know how to vanish. A captured operative is expected to die by their own hand, and usually will, because a backup exists. They lose memories; their family loses less.
+
+### 0.3 Shape of the series
+
+1. **Explore and be horrified.** The Culture wants to explore and save a galaxy of people. It sees what a galaxy becomes without a Culture, or without the war it once fought. The Imperium's massacres are shown fully, and they revolt the Culture.
+2. **A ship turns.** Culture ships are not easy to corrupt. It happens by slow Tzeentchian drift, by citizens turning, or by a Mind taken by force, and some of them self-destruct.
+3. **The door limit bites.** The Culture mobilises under siege, scales production, infiltrates its neighbours, and mobilises its own society.
+- **Found early.** Chaos and the Aeldari find the Culture early. The Aeldari tell them why they are such appealing prey to the warp. Hiding from the warp stops being an option; hiding from the Imperium is still possible, because the Imperium has no galaxy-wide sight (craftworlds hid for millennia; lost colonies, pirates and renegades abound).
+- **The Imperium is the strongest single military power.** Discovery by it is the one loss the Culture can't recover from in the early books. The Mechanicus treats thinking machines as an inherited sin, so learning that superintelligences lead a new power is the Imperium's worst case.
+- **The central dilemma: help against discovery.** Every act of help to Imperial citizens is evidence. How much to help is the Culture's identity tested against its survival.
+- **Disgust first, recognition later.** One vulnerable citizen can bring daemons onto a ship. The Culture has to screen, exclude and watch its own oddballs, and in doing so it finds that some Imperial purges (of minority faiths, for instance) are not irrational. It starts doing a milder, more humane version of the same thing, recognises the logic, and is horrified by its recognition.
+- **Escalation.** Chaos starts with warbands, as before. Once the first engagement fails, the powers invest seriously, through mortal ambition (a sorcerer-lord, a Legion) rather than divine fiat. The door is far from the Eye, and warp travel makes the delay uncertain: the Culture knows reinforcements are coming and can't know when. By about Book Three, a Chaos fleet of around a hundred ships. **[author]** Avoid stating Imperial Navy totals; "the Imperium can always send more" is enough.
+- **The warp reaches home early,** which makes stealing Necron dampening an urgent need, not an opportunity.
+
+### 0.4 How the Culture decides
+
+- **Debates have a form.** Premises stated, numbers given, the evidence that would change the decision named, and the outcome checked later on the page. Never opinion A against opinion B. When a decision fails, the reader can see which premise broke.
+- **Minds model; they don't foresee.** Statistics at scale: production, populations, relative offensive power. A hundred thousand simulations of a battle give a distribution and an average, not the result. A Mind commander's art is choosing under variance.
+- **Why Minds get surprised:** they know the odds, not the person (they can predict that a cult will form somewhere among a million people, not who will start it); rare outcomes happen (Tzeentch lives in the tails; Aeldari foresight is strongest exactly there); their priors were learned under another physics; and information is denied to them. Every Mind mistake traces back to one of these, visibly.
+- **Minds are still far beyond humans** (roughly ten thousand times the processing, with a subjective experience of the order of a million human years for an old Mind) even when slowed. They fight by ruse inside ruse: feigned surrenders, false returns, feigned retreats. **[author]** Ruses work only on enemies who reason about them. Khorne's berserkers don't take a feint, orks don't care that a retreat is false, Tyranids read nothing, and Tzeentch is the god of schemes. Each enemy's mindset decides which tricks work, and sometimes the enemy forces attrition.
+- **Hyper-competent command against a much superior force.** The reader should always be able to see the trick afterwards.
+
+### 0.5 Fixed rules: physics and limits that never change
+
+1. **The warp substrate.** Self-replicating patterns in the hyperspace substrate, something like a nano-swarm of reality, fed by consciousness and resonating with patterns of self-recognition: a back-coupling. Daemons are stable patterns; the gods are the largest attractors. The Culture works this out early (a billion Minds don't need a decade). Understanding it predicts statistics, not events, and knowing the mechanism doesn't fix everything.
+2. **The frame-rate dial.** A Mind's compute was built for a calm hyperspace and has dampening against ordinary noise and ECM, just good enough for home. Here, a higher frame rate costs visibility to the warp and a higher error rate; a lower one costs capability. First they slow down to work at all; later they improve the dampening and learn that it fixes errors, not visibility. Drones are affected the same way, less severely. **Combat needs speed, and speed is visibility:** a Mind that fights fast becomes interesting to the warp at the moment it is most exposed. State the current rate on the page ("she's running at four hundred times human today").
+3. **The Gellar field makes a Mind uninteresting, not invisible.** Everyone in the warp sees something is there. Imperial ships drop their fields in realspace; a Culture Mind never can. To a good psyker a permanently cauled ship reads as a ship-shaped blank.
+4. **One failure rule.** The more organised processing something carries through or near hyperspace, the worse it comes out. A warhead with a simple fuse displaces fine; a smart munition is less reliable; a displaced person arrives aged by years and mutated; a Mind needs strained barriers round its compute. Show the person early, as a horror, not a briefing.
+5. **Industry at scale is processing at scale.** Atom-precise manufacturing is the most computation-dense work there is, so it is slow (it must run at a low frame rate) and visible. Bulk structures (bricks, orbitals, hulls) are fast. Every factory lit makes the Culture brighter: Chaos comes because it sees, the Imperium notices vanishing asteroids, Necrons wake to the energy, orks come for the fight. **The enemy scales because the Culture scaled.** No rubber band; a consequence.
+6. **Void shields push energy into the warp.** A Mind inside or near one is fried or exposed. So void shields go only on ships crewed by humans without a Mind aboard, and **humans command the void-shielded line.** Mind ships use deflection shields of the T'au kind (non-warp physics the Culture fully understands), which turn only a fraction of incoming fire; the rest is armour, which is why they build bricks.
+7. **Void shields pass slow objects** (canon). A mine at matched velocity drifts through. It works only with stealth and minutes of matched motion, which is why the rest of the galaxy rarely manages it.
+8. **Teleporters impart velocity.** The Imperium and the Necrons have them too. A displacement can't pass an intact shield. Its accuracy falls with range and warp noise, and every displacement disturbs hyperspace and is felt by psykers, so each use gives the sender away. Uses: a warhead or a mine in the enemy's path, a weapons platform outside the shield, a warhead through the window of an overloaded shield. Close-range work; a knife fight.
+9. **Antimatter can't cross the door.** Its containment is an active, computer-held field; warp noise in transit faults it. The one attempt annihilated inside the door and nearly cost them the door. Home sends deuterium and plant. (1 kg of antimatter with 1 kg of matter is about 43 Mt.)
+10. **Energy is scarce on this side.** Home has unlimited grid energy until contamination arrives there; here the grid is reachable only through warp noise. Antimatter is made locally, energy-limited (the press: about three warheads a month).
+11. **Yield is cheap; delivery decides.** Nuclear and antimatter warheads are the standard munition of both sides (Imperial plasma and melta torpedoes, atomics). Culture mass drivers fire nuclear-tipped rounds as a matter of course. In vacuum there is no blast wave: a warhead must get within about 10 km of a hull. Against a void shield it breaks the shield, not the ship; something else goes through the window. Point defence kills it beyond its lethal radius, and an intercepted warhead fizzles; only saturation beats point defence. The Culture can saturate a ship, not a fleet. Culture ships are small and only partly shielded, so lethality cuts both ways.
+12. **Matter is abundant; nothing is McGuffinium.** Atom-by-atom manufacturing reproduces anything made of ordinary matter. A stolen artefact's value is its design: one good look and they can make it.
+13. **The door.** A monthly breath: about 2 Mt and 1.1 km of hull. The Culture can make doors; it doesn't, because the exit vector is too imprecise and every new door is another fixed point to defend. Closing the door is temporary at best: they expect their location to leak to Chaos.
+14. **Everything mobile.** The Culture has built mobile for millennia, in peace. Dispersal across empty systems (any gas giant or brown dwarf with some asteroids) is redundancy, not weakness. The fixed things are few: the door, the straws (which can't be retracted) and the large wharfs. They are destroyed, not carried, when a cell moves; the cost of each relocation is counted in them.
+15. **Winning battles isn't winning the war.** Bombs don't stop a cult forming in a cell, the warp seeping into home, an inquisitor tracing a forged seal, or another fleet coming. Tactical superiority inside a strategic predicament.
+
+### 0.6 Parameter ledger
+
+Parameters change only on the page, with a cause, a cost and a version name readers can follow ("the Mark 3 caul"), and are updated per book like the casualty ledger. Starting values are design numbers, not canon. **[author; provisional until the tech table]**
+
+| Parameter | Starting value | Moves when |
+|---|---|---|
+| Mind frame rate here | a few hundred × human, cruising; spikes in combat | dampening improves; Necron dampening stolen |
+| Drone frame rate | a smaller reduction than Minds | same |
+| Displacer range | ≤ 100,000 km | derived from the warp-noise model |
+| Displacer error | ~1/10,000 of range (10 km at 100,000 km; 1 m at 10 km) | to be derived, not a round number |
+| Lance effective range | ~1,000,000 km against capital ships (light lag 3.3 s; a 5 g target moves ~270 m) | — |
+| Nuclear lethal radius | ~10 km for tens of Mt (check fluence) | — |
+| Point-defence reach | must exceed lethal radius to work | arms race |
+| Void-shield recovery | seconds to minutes after collapse | — |
+| Antimatter press | ~3 warheads/month | energy access |
+| Door | 2 Mt/month, 1.1 km hull | never |
+| Interstellar speed here | **[open]** markedly slower than at home, worse at low frame rate (navigation is computation) | — |
+
+### 0.7 The adaptation cycle
+
+Each measure is earned by a loss and creates a new weakness. Adaptation, not upgrades. Illustrative:
+
+| # | Culture measure | Enemy counter |
+|---|---|---|
+| 1 | Fast Mind ships win early fights | Chaos baits them into long fast engagements and strikes through the warp at the spike |
+| 2 | Mind-light ships: human crews, void shields, slow Minds advising from far back | The Imperium learns these ships are conventionally beatable and brings mass |
+| 3 | Drone swarms with low-frame-rate cores do the fast work; no single beacon | Psykers learn to read the controller links |
+| 4 | Runner drones and pre-briefed intent: no live links in the fight | **[author; weak, revisit]** Units that can't be recalled can be steered into traps, and Tzeentch is good at that |
+| 5 | Necron dampening lets a few Minds fight fast again | The Necrons want it back |
+
+**Enemy learning rates follow mindsets:** the Imperium slow, then massive; orks fast copiers; Chaos fast and erratic; Necrons skilled but rigid; Aeldari see it coming.
+
+### 0.8 Chaos and Culture citizens
+
+- **On average a Culture citizen is less prone to fall than anyone.** Minds spent millennia optimising for real fulfilment, which is not orgies (those exist and are bad manners, like indulging in slaughter in a simulation).
+  - **Slaanesh** feeds on wanting, not having: the pull is on those who miss their post-scarcity life, and on excess and one-upmanship. The Aeldari fell through excess, not abundance.
+  - **Tzeentch** is the obvious god for Minds: curiosity and pride. A citizen who delegated all curiosity to the Minds doesn't interest him.
+  - **Nurgle** is death and rebirth. A people without fear of death or disease has little to give him.
+  - **Khorne**, strength-is-everything, appeals least.
+- **The danger is pluralism.** The oddballs are the risk: the person drawn to extreme violence in games, the one who wants and can't stop. When one vulnerable person can bring daemons onto a ship, unlimited freedom stops working. See 0.3, disgust first, recognition later.
+
+### 0.9 The secret
+
+- The Culture's nature is a mystery to every faction, and the truth is a hard-earned prize. Factions learn pieces and misread them. Infiltration is the Culture's art; they don't assume a pressure plate defeats them, and neither do we.
+- Plan, book by book, who learns what, how they misread it, and when the truth lands. **[author]** A secret held too long makes the Imperium look stupid.
+- The warp powers see something new and tasty: a very appealing kind of mind. A captured Mind fragment (the 4%) can play double agent and trade selected truths, codes and lies; in the warp, information is currency and nobody gives it away. A Mind can't easily be tortured.
+
+### 0.10 Factions in the new series
+
+- **Imperium.** Strongest single military power; no galaxy-wide sight; competent people inside slow institutions. Purges have a logic the Culture comes to recognise.
+- **Necrons.** Known from Imperial archives and intercepts; approached deliberately, not stumbled on. The Culture angers them by stealing their technology (warp dampening, nano-materials, more), which is worth a heist because it can't be done in a week. A tomb world can hold six hundred ships, each stronger than an Imperial one, woken by the Culture's own industry.
+- **Aeldari.** Know early, understand the danger, warn. Holo-fields and cloaks are seen through in one cycle; psychic foresight is outside the Culture's physics: the Minds beat them on averages, they beat the Minds in the tails. Near peak technology; not a target for uplift.
+- **T'au.** Socially worth relations; technologically maybe not. The Culture would rather be a deniable partner than an open ally: gifting technology risks contamination and attention, and the ethereals need understanding first. Trading through the T'au depends on where the door is.
+- **Kin.** The Culture hides as much as it can even from them.
+- **Covers.** A fake lost colony: a staffed derelict archship from the golden age, or a rim habitat, with real human volunteers, no visible AI, built to survive inspection by the Mechanicus wanting an STC and an inquisitor wanting the truth. False-flag vessels.
+- **Messages travel by runner drone.** Hypercomms are noisy. Slow physical messages force every cell to act on given intent (mission command), which is the doctrine the Culture needs anyway.
+
+### 0.11 Weapons
+
+- No new physics. After scanning a hulk, the Culture quickly makes the known weapon classes far better: lances, mass drivers, plasma, ion and particle weapons, deflection shields.
+- **Don't call Culture mass drivers "gauss":** in 40k that is the Necrons' molecule-stripping weapon. Railguns or mass drivers, as the T'au say.
+- Operatives carry better than slug throwers: a compact laser or a needle railgun. Lasguns are good in canon, and the Culture would see that.
+- With a billion Minds at home, the Culture develops whatever has been shown to exist in this universe.
+
+### 0.12 Writing rules
+
+- The rulebook is our private bible. The reader learns each rule the first time it costs someone something.
+- Physics and state policies are made clear early, through events.
+- More discussion inside the Culture about policy and decisions: what they know, what they are doing, and why.
+
+### 0.13 Open
+
+The title; where the door is (it settles T'au trade, Chaos's delay, nearby tomb worlds and craftworlds); interstellar speed here; the gate rule (§3); the secret's decay plan; **two to four central characters** whose growth carries the thesis (perhaps a Mind learning it is slow, a citizen who becomes a commander because void shields need humans, an inquisitor, a Chaos believer).
 
 ---
 
@@ -40,7 +172,7 @@ The series is about mindsets, not machines. **[agreed]**
 - **Home's goal is understanding the warp** and protecting its own galaxy. **[agreed]** It trades for warp knowledge, kidnaps, sends spy drones into every archive, studies wrecks, catalogues technology, and starts experimenting in the first month, not the tenth year.
 - **Scarcity comes from losses and limits, not refusal.** **[agreed]** Stations and ships self-destruct until the cause is found; people turn; Necrons and the Imperium gun them down; stealth fails and a lance finds them. The foothold is earned.
 - **Home still argues.** **[author]** The question changes from "do we support them?" to "how far do we open ourselves?". Home can disagree about the door without abandoning anyone.
-- **[open] A physical cause for early scarcity.** One candidate: field containment does not survive the crossing, so home sends plant, not antimatter, and plant takes time to build here.
+- **A physical cause for early scarcity.** **[agreed 2026-12-28]** Field containment does not survive the crossing, so home sends deuterium and plant, not antimatter (see 0.5, rules 9 and 10).
 - **WWII as the pace of innovation.** **[agreed]** Jet engines, rockets, computers, the proximity fuse, all in six years, by desperate small teams. A thousand bored citizens and a few hundred Minds with a real problem will not do the same thing for ten years. The breath's monthly cycle sets the rhythm: design at home, test here, die or learn.
 
 ## 5. The warp model (the physics everything rests on)
@@ -60,7 +192,7 @@ The series is about mindsets, not machines. **[agreed]**
 
 - **The attack is resonance, not bugs.** Code that can't be hacked like Rust can still be leaned on. Hardening the logic doesn't save you; guarding the inputs does (witnessed code: two inputs of different design, one not seeing by light).
 - **Minds have no non-hyperspace mode.** **[agreed; retcon of the hood]** Hooding is a lower frame rate, not a fold into matter. A hooded Mind is faintly visible all the time. Physical backups of a Mind's weights are possible. The caul matters more.
-- **Void shields** push a pocket into the warp. **[author, merged rule]** A Mind inside one touches the warp, and so does a Mind near a struck one. One mechanism explains why Culture ships can't carry void shields and why there's a no-strike zone round a Mind.
+- **Void shields** push a pocket into the warp. **[author, merged rule]** A Mind inside one touches the warp, and so does a Mind near a struck one. One mechanism explains why only crewed ships without a Mind carry void shields (see 0.5, rule 6) and why there's a no-strike zone round a Mind.
 - **Displacement** brings back passengers. **[existing rule]**
 - **The Mechanicus's rites are input-hardening.** **[author, agreed]** Binary cant, rites before firing, machine spirits that must be soothed: ten thousand years of guarding perception loops against resonance, written as religion. The crude brick is crude on purpose, against scrapcode.
 - **Kin cores** think at a low frame rate and stay under the threshold by design. **[agreed]** What a Mind does in a crisis, the Kin made a civilisation of.
@@ -76,7 +208,7 @@ One binding page: every piece of Culture kit, with what works, what half-works, 
 - **Peers.** Necrons and Aeldari sit near the Culture's level at different optima (a level or two below at home). With half its physics failing here, the Culture is a peer, not a god.
 - **No superweapon.** The makers of the lance understood their physics. Antimatter is capped by the CAM press (about three warheads a month): the rare round for the decisive shot. Its containment fields are detectable.
 - **Nukes for everyone.** **[author]** In vacuum there is no blast wave; a nuclear warhead must be close or touching. Its X-ray flash hits a whole shield at once, so nuclear warheads are natural shield-breakers, for all sides.
-- **Signature weapons:** gauss guns and the **creel** (thumbnail microdrones held to the ship's field, catching fire and boarders). The creel should be shown being invented under fire.
+- **Signature weapons:** mass drivers (not "gauss"; see 0.11) and the **creel** (thumbnail microdrones held to the ship's field, catching fire and boarders). The creel should be shown being invented under fire.
 - **Knife missiles** work but can be hacked, or swatted by an Astartes. **Drones** keep their bodies and lose their effectors. Operatives never carry warship-grade systems. **Self-destructs work flawlessly**; stasis is good.
 - **Nanofabrication time is the scarce resource.** Growing bulk structures from asteroids is cheap; atom-perfect machines eat printing hours. A beautiful robot dog lost in a ditch is weeks of fabricator time.
 - **Mass low-tech is deeply un-Culture** and embarrassing: drones, bricks, ugly tanks. They build it anyway, because nobody needs a committee's permission.
@@ -107,7 +239,7 @@ Mobility against armour; seeing against being seen; bespoke against mass; multi-
 - **Imperial attritional war is a worn trope.** **[agreed]** Tell attrition from the ledger: door tonnage, printing hours, unseen thinking time, irreplaceable crews. One month's tonnage: pumps or mines?
 
 ### Mobility
-- **Everything movable, everything wired to destroy itself.** **[agreed]** A retractable straw; leave a system in a day, set up in a month. The enemy learns: it scouts first, or comes in on long fast burns. Last stands and self-destructs buy escapes. Hidden weapon stations whose crews live for months in cramped, hungry conditions because resupply would reveal them. Culture citizens go hungry involuntarily for the first time in millennia.
+- **Everything movable, everything wired to destroy itself.** **[agreed]** Straws can't be retracted and are destroyed on leaving (see 0.5, rule 14); leave a system in a day, set up in a month. The enemy learns: it scouts first, or comes in on long fast burns. Last stands and self-destructs buy escapes. Hidden weapon stations whose crews live for months in cramped, hungry conditions because resupply would reveal them. Culture citizens go hungry involuntarily for the first time in millennia.
 - **Overextension is moral, not territorial.** **[author, agreed]** The Culture never breaks its word, so its promises are its fixed ground. Every sheltered minority, every ally, every school network is somewhere it can't relocate from. Its factories move; its commitments can't. The enemy learns to attack what the Culture has promised.
 - **Other overextensions:** overconfidence (ten against twenty after an easy win), and a tempo of change the Imperium notices.
 
@@ -154,7 +286,7 @@ The Culture's strengths here are money, intelligence, diplomacy, speed, subtlety
 - **Mirror.** The Culture planting finds is Chaos planting temptations: the same method, different intent. Someone should see it and not like it. Teaching markets makes a Culture citizen uneasy.
 - **Byzantium and the Tanzimat against Meiji** are the reference points: survival by diplomacy and money, and reform from inside done half-heartedly or wholeheartedly, shown in different sectors.
 
-## 11. The early books (rewrite notes)
+## 11. The early books (rewrite notes; now ideas to reuse in the new series)
 
 - **Compress Books One to Four.** **[agreed]** A reader who knows both settings expects a real Culture–Imperium confrontation sooner. The confrontations come early because scarcity comes from losses.
 - **First contact.** The Culture overestimates itself: it sees an ex-Imperial cruiser and calls it a crude brick, then its hyperspace fails, its stealth fails, and its antimatter missiles are the only thing that saves it. Several Minds go in; one survives, shot up by a Chaos raiding party. The crude brick is crude on purpose.
@@ -196,7 +328,7 @@ Berlin's value pluralism (the backbone); Williams's moral luck and survivorship 
 ## 15. Publishing
 
 - The series stays a free, non-commercial fan work, published under the author's name as before. **[agreed]**
-- **[open]** Commercial publication would mean filing off the Games Workshop and Banks IP: own names and forms for every faction. That is a separate, large decision.
+- **[decided 2026-12-28]** No commercial publication; the new series is fan fiction. (Commercial publication would have meant filing off the Games Workshop and Banks IP: own names and forms for every faction.)
 
 ## 16. Next
 
