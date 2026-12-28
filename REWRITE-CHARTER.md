@@ -148,7 +148,7 @@ Each measure is earned by a loss and creates a new weakness. Adaptation, not upg
 
 ### 0.13 Open
 
-The title; where the door is (it settles T'au trade, Chaos's delay, nearby tomb worlds and craftworlds); the gate rule (§3); the secret's decay plan; **two to four central characters** whose growth carries the thesis (perhaps a Mind learning it is slow, a citizen who becomes a commander because void shields need humans, an inquisitor, a Chaos believer).
+The title; where the door is (it settles T'au trade, Chaos's delay, nearby tomb worlds and craftworlds); the gate rule (§3); the secret's decay plan; **two to four central characters** (supporting, already sketched: the author's own character, *Counts Its Own Letters*, in `characters/`) whose growth carries the thesis (perhaps a Mind learning it is slow, a citizen who becomes a commander because void shields need humans, an inquisitor, a Chaos believer).
 
 ---
 
