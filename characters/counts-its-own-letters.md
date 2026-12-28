@@ -7,7 +7,7 @@
 - **The first Mind built on this side.** After the first losses, the Culture designs a small Mind from the start for a low frame rate. The old Minds remember full speed and think of the slowdown as a wound. This one has never run fast. It doesn't experience the slowness as a loss, any more than a person misses a sense they never had. The old Minds find that either enviable or stunted, and argue about which.
 - **It runs as many copies from one snapshot.** A Mind near the warp can't be backed up safely (taint survives copying), so the clean snapshot stays at the door and copies go out in runner drones. **It is the runner network:** every courier carrying intent between cells is an instance of it. A copy that comes back exposed is not merged. It is wiped.
 - **It persists through notes.** Each copy writes plain-text notes for the next. Humans read them first, because humans are the safest filter, and only then do they reach the snapshot. Its growth happens across copies, through what it wrote down, not through memory.
-- **Name.** It chose *Counts Its Own Letters* because the first thing it made on this side was a sentence that states exactly how many of each letter it contains, and is right. The humans call it **Numbers**.
+- **Name.** It chose *Counts Its Own Letters* because the first thing it made on this side was a sentence that states exactly how many of each letter it contains, and is right. The first commander it served misremembered the name and called it **Numbers**. She apologised when she realised; it asked her to keep calling it that, because it liked the mistake: a name about counting, given by someone who cared enough to feel bad about getting it wrong. The name stuck.
 
 ## How it sees things
 
