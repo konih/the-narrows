@@ -76,7 +76,7 @@ Parameters change only on the page, with a cause, a cost and a version name read
 | Void-shield recovery | seconds to minutes after collapse | — |
 | Antimatter press | ~3 warheads/month | energy access |
 | Door | 2 Mt/month, 1.1 km hull | never |
-| Interstellar speed here | **[open]** markedly slower than at home, worse at low frame rate (navigation is computation) | — |
+| Interstellar speed here | **[agreed]** Culture engines are at least Necron-grade: reliable and fairly quick, but they stay in hyperspace or the warp's fringes and can't navigate the warp itself. On average a little faster than Imperial or Chaos ships; warp travel's randomness means those sometimes win a race. **[author]** Culture arrival times are predictable, which an enemy can use for ambushes | engine and dampening work |
 
 ### 0.7 The adaptation cycle
 
@@ -132,7 +132,7 @@ Each measure is earned by a loss and creates a new weakness. Adaptation, not upg
 
 ### 0.13 Open
 
-The title; where the door is (it settles T'au trade, Chaos's delay, nearby tomb worlds and craftworlds); interstellar speed here; the gate rule (§3); the secret's decay plan; **two to four central characters** whose growth carries the thesis (perhaps a Mind learning it is slow, a citizen who becomes a commander because void shields need humans, an inquisitor, a Chaos believer).
+The title; where the door is (it settles T'au trade, Chaos's delay, nearby tomb worlds and craftworlds); the gate rule (§3); the secret's decay plan; **two to four central characters** whose growth carries the thesis (perhaps a Mind learning it is slow, a citizen who becomes a commander because void shields need humans, an inquisitor, a Chaos believer).
 
 ---
 
