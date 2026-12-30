@@ -29,3 +29,14 @@ Books One to Three are a working draft. `RETCONS.md` lists the story changes agr
   - `notes.md`: new rules (no two shops alike, the brick, the seven-clause form, the cut, the hush, the Tether), what was settled, and open threads.
   - `ERRATA.md`: what was left and why.
   - `PLAN.md`: the plan, revised after critique. It contains spoilers.
+
+## The Calm
+
+A second series, begun in December 2026. It starts again from the same premise with a new cast and stricter rules, and does not continue the six books above. Everything for it is under `the-calm/`.
+
+- `the-calm/BIBLE.md`: the rules, hardware, cast and calendar. It contains spoilers.
+- `the-calm/CONTINUITY.md`: the facts and persons to keep straight between books. It contains spoilers for everything written so far.
+- **Book One: Dead Reckoning.** See `the-calm/books/01-dead-reckoning/`: twenty-two chapters in three parts, about 98,600 words.
+  - `notes.md`: the rules the book fixed and what it left open.
+  - `ERRATA.md`: the deliberate bends, what three critiques found, what was fixed, and what was left.
+  - `PLAN.md`: the plan the book was written from. Where it differs from the text, the text is right. It contains spoilers.

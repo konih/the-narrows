@@ -36,6 +36,21 @@
 
 **[open]** Whether it has a part in the undecided hand. If so, a small one: perhaps arguing in the debate for consent in advance.
 
+## As of *The Calm*, Book One (*Dead Reckoning*)
+
+This is where the character first appears on the page. The facts below are fixed and are spoilers for that book; `the-calm/CONTINUITY.md` holds the rest.
+
+- It was built on the far side by a sitting, from parts sent through the door, with no word from home. One ship dissented: "You are building a child in order to send it out with the post." Home has not yet said what it thinks.
+- It thinks at a rate of 200, where the ships there cruise at 300. It woke on Day 158.
+- It runs as copies in forty runner drones. A copy writes its notes in plain text, a person reads them first, and every returning copy is wiped. One copy is kept and never leaves.
+- Chapter 18 is the notes of copy 7. Its first sentence counts its own letters, and the count is correct.
+- A person named it "Numbers" by mistake. It checked the mistake three ways and asked to keep it.
+- Its first error on the page is small and its own: it said "I don't know" when it meant that it would rather not be the one to say.
+- At sitting 14 the kept copy asked for one clause of a public statement to be struck, under its own name, because the clause was false.
+- The enemy has its name.
+
+None of the three tests in the arc has been spent. Test 1 is set up.
+
 ## Sample
 
 > The cell's commander asked me whether I minded being wiped.
